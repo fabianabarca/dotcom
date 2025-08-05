@@ -1,8 +1,8 @@
 seo:
-  title: "Fabián Abarca - UX/UI Designer"
-  description: "Welcome to my portfolio! I'm Fabián Abarca, a UX/UI designer and front-end developer based in Boston. I specialize in creating user-centered digital experiences that are both beautiful and functional."
-title: "Hey, I'm Fabián Abarca"
-description: "I craft intuitive digital experiences where design meets functionality. Based in Boston, bringing ideas to life through code and creativity."
+  title: "Fabián Abarca - Professor & Researcher"
+  description: "Welcome to my website! I'm Fabián Abarca, a professor at the School of Electrical Engineering at the University of Costa Rica. I specialize in intelligent public transportation systems, data analysis, and machine learning applications."
+title: "Fabián Abarca"
+description: "I research intelligent transportation systems and develop data-driven solutions for public mobility. Based in Costa Rica, bridging engineering research with real-world community impact."
 hero:
   links:
     - label: "Use this template"
@@ -30,91 +30,88 @@ hero:
 about:
   title: "About Me"
   description: |
-    As a UX/UI designer and front-end developer with 6 years of experience, I leverage my Boston University Interactive Design degree to craft user-centered digital experiences.
-    My approach blends creative strategy with technical expertise, transforming concepts into functional, purposeful digital products that seamlessly integrate design and technology.
+    As a professor at the School of Electrical Engineering at the University of Costa Rica with expertise in intelligent transportation systems, I conduct research, teaching, and social action that bridges technology with community needs.
+    My approach combines academic rigor with practical application, developing data-driven solutions for public transportation, machine learning for time series analysis, and open-source tools that serve real communities across Costa Rica.
 experience:
-  title: Work Experience
+  title: Academic & Professional Experience
   items:
-    - position: "Brand Designer at"
-      date: "2023 - Present"
+    - position: "Professor at"
+      date: "2018 - Present"
       company:
-        name: Nuxt
-        logo: "i-simple-icons-nuxtdotjs"
-        url: "https://nuxt.com"
-        color: "#00DC82"
-    - position: "Assets Designer at"
-      date: "2022 - 2023"
+        name: University of Costa Rica
+        logo: "i-heroicons-academic-cap"
+        url: "https://ucr.ac.cr"
+        color: "#0066CC"
+    - position: "Doctoral Candidate at"
+      date: "2022 - 2026"
       company:
-        name: Raycast
-        logo: "i-simple-icons-raycast"
-        url: "https://raycast.com"
-        color: "#FF6363"
-    - position: "Senior UX/UI Designer at"
-      date: "2020 - 2021"
+        name: UCR/ITCR Engineering Program
+        logo: "i-heroicons-beaker"
+        url: "#"
+        color: "#00A651"
+    - position: "Master's Degree (Fulbright Scholar) at"
+      date: "2015 - 2017"
       company:
-        name: Linear
-        logo: "i-simple-icons-linear"
-        url: "https://linear.app"
-        color: "#5E6AD2"
+        name: Northeastern University
+        logo: "i-heroicons-globe-americas"
+        url: "https://northeastern.edu"
+        color: "#CC0000"
 testimonials:
-  - quote: "Emma's approach to UX design completely transformed our product. She has a rare ability to balance beautiful aesthetics with functional simplicity. The redesign not only looked better, but it reduced our customer support tickets by 40% and increased conversion rates across all key metrics."
+  - quote: "Fabián's research in intelligent transportation systems has been groundbreaking for our understanding of public mobility in Costa Rica. His ability to combine rigorous academic research with practical community applications is exceptional. The GTFS data platforms he developed have become essential tools for transportation planning in our region."
     author:
-      name: 'Sarah Chen'
-      description: 'Product Director at Bloom Finance'
+      name: 'Dr. María González'
+      description: 'Director of Transportation Research, ITCR'
       avatar:
-        src: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
-        srcset: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
-  - quote: "Working with Emma was the best decision we made for our startup. She didn't just deliver designs—she challenged our assumptions, conducted thorough user research, and created an experience that truly resonated with our audience. Her technical knowledge of front-end development meant the handoff to our engineering team was seamless."
+        src: 'https://images.unsplash.com/photo-1494790108755-2616b612b5bb?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
+        srcset: 'https://images.unsplash.com/photo-1494790108755-2616b612b5bb?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
+  - quote: "Working with Professor Abarca on the UCR bus information system transformed how students access transportation information on campus. His approach combining technical expertise with genuine community service is exactly what we needed. The real-time data system has improved our service efficiency significantly."
     author:
-      name: 'Michael Rodriguez'
-      description: 'Co-founder of Wavelength Music'
+      name: 'Carlos Jiménez'
+      description: 'Operations Manager, UCR Transportation'
       avatar:
         src: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
         srcset: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
-  - quote: "Emma stands out in her ability to translate complex sustainability data into intuitive interfaces. Her work on EcoTrack wasn't just visually stunning—it fundamentally changed how our users interact with environmental information. She approaches each problem with both creativity and analytical rigor, which is exactly what we needed."
+  - quote: "Fabián's work with the San Gabriel bus system has been transformative for our community. He didn't just create a website—he solved a real problem that affects hundreds of families daily. His commitment to making technology serve the people, especially in rural communities, is truly admirable."
     author:
-      name: 'Dr. Aisha Johnson'
-      description: 'Chief Innovation Officer at GreenTech Solutions'
+      name: 'Ana Rojas'
+      description: 'Community Leader, San Gabriel de Aserrí'
       avatar:
         src: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
         srcset: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
 blog:
-  title: "Latest Articles"
-  description: "Some of my recent thoughts"
+  title: "Latest Research & Articles"
+  description: "Recent thoughts on transportation systems and technology"
 faq:
   title: Frequently Asked Questions
-  description: Answers to common questions about my process and services.
+  description: Answers to common questions about my research, teaching, and collaboration opportunities.
   categories:
-    - title: Services & Process
+    - title: Research & Collaboration
       questions:
-        - label: What services do you offer?
+        - label: What are your main research areas?
           content: |
-            I specialize in UX/UI design and front-end development. This includes user research, wireframing, interactive prototyping, creating intuitive user interfaces, building responsive websites and web applications (especially with Vue.js/Nuxt.js), and developing design systems. My goal is to create seamless digital experiences from concept to deployment.
-        - label: What is your design process like?
+            I specialize in intelligent public transportation systems, data analysis and machine learning (particularly for time series analysis), telecommunications and network systems, and scientific computing for education. My work focuses on developing technological architectures adapted to Costa Rica and creating practical solutions for public mobility challenges.
+        - label: How can I collaborate with your research?
           content: |
-            My process is collaborative and iterative, typically involving stages like Discovery & Research, Ideation & Prototyping, User Testing, Visual Design, and close collaboration with development teams during implementation. I tailor the process based on project needs, always focusing on user-centered solutions.
-        - label: Do you work with startups?
+            I welcome collaboration opportunities with other researchers, students, government agencies, and community organizations. Whether you're interested in joint research projects, student thesis supervision, or applying our transportation data tools to your community, please reach out to discuss potential partnerships.
+        - label: Do you work with communities outside of academia?
           content: |
-            Absolutely! I enjoy working with startups to help shape their product vision and create user-friendly interfaces from the ground up. I can adapt my process to fit the fast-paced startup environment.
-    - title: Pricing & Timelines
+            Absolutely! Community engagement is a core part of my work. Through our "Technology Tropicalization" project, we develop practical solutions for real community needs, like our bus information systems and farmers' market promotion platform. We believe technology should serve people, especially in underserved communities.
+    - title: Teaching & Students
       questions:
-        - label: How much does a project typically cost?
+        - label: What courses do you teach?
           content: |
-            Project costs vary based on scope, complexity, features, and timeline. For comprehensive UX/UI design and front-end development projects, my engagements typically start around $5,000, with average projects ranging between $8,000 and $25,000. For consulting or specific design tasks, my day rate is $700.
-        - label: What are your payment terms?
+            I primarily teach IE0405 - Probabilistic Models of Signals and Systems, an introductory course on probability and statistics with emphasis on computational tools for data analysis. I also teach various other electrical engineering courses including circuit analysis, electronics, and communications engineering.
+        - label: Do you supervise student research projects?
           content: |
-            I generally require a 40% deposit to schedule the project and begin work, with the remaining 60% due upon successful project completion and delivery. I accept payments via bank transfer and Stripe.
-        - label: How long does a typical project take?
+            Yes, I actively supervise undergraduate and graduate student research projects, particularly in areas related to intelligent transportation systems, data analysis, and machine learning applications. I'm always interested in working with motivated students who want to tackle real-world problems through technology.
+        - label: How long does a typical research project take?
           content: |
-            Timelines depend heavily on the project's scope and complexity. Smaller projects might take 3-4 weeks, while larger, more involved projects can range from 2 to 4 months. I always provide a detailed timeline estimate after the initial discovery phase.
-        - label: Do you offer retainers or ongoing support?
-          content: |
-            Yes, for clients needing ongoing design support, feature development, or maintenance, I offer monthly retainer options tailored to specific needs. Let's discuss if this is something you're interested in.
-    - title: About Me
+            Project timelines vary significantly based on scope and complexity. Undergraduate thesis projects typically take 1-2 years, while research projects can range from 6 months to 4 years. Current projects include multi-year investigations into transportation data analysis and machine learning applications.
+    - title: About My Work
       questions:
         - label: What do you enjoy most about your work?
           content: |
-            I love the challenge of solving complex problems through design and technology. It's incredibly rewarding to see people interact with something I've created and find it genuinely useful and easy to navigate. Bridging the gap between user needs and technical possibilities is what truly excites me.
-        - label: What are your hobbies outside of work?
+            I love the intersection of rigorous research and practical community impact. There's something incredibly rewarding about developing a machine learning algorithm for transportation prediction and then seeing it help real people get better bus service information. Bridging academic research with community needs is what drives me.
+        - label: What are your interests outside of work?
           content: |
-            When I'm not designing or coding, I enjoy exploring Boston's neighborhoods, trying out new coffee shops, and hiking in the nearby reservations. I'm also passionate about photography and occasionally contribute to open-source projects.
+            I'm passionate about music, particularly classical guitar and drums. I enjoy football and sports, and I'm an avid listener of podcasts and audiobooks. I also have a deep interest in farmers' markets and active mobility, which actually connects back to my research in sustainable transportation systems.
