@@ -27,7 +27,8 @@
     "comark-pele": "^1.1.1",
     "motion-v": "^2.15.0",
     "nuxt": "^4.7.1",
-    "nuxt-og-image": "^7.4.1"
+    "nuxt-og-image": "^7.4.1",
+    "nuxt-studio": "^1.8.2"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",

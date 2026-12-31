@@ -7,6 +7,7 @@ export default defineNuxtConfig({
     '@nuxt/content',
     '@comark/vue',
     '@nuxtjs/i18n',
+    'nuxt-studio',
     '@vueuse/nuxt',
     'nuxt-og-image',
     'motion-v/nuxt'
@@ -54,6 +55,16 @@ export default defineNuxtConfig({
       teaching: { es: '/docencia', en: '/teaching', pt: '/docencia' },
       speaking: { es: '/charlas', en: '/talks', pt: '/palestras' },
       about: { es: '/acerca-de', en: '/about', pt: '/sobre' }
+    }
+  },
+
+  studio: {
+    route: '/_studio',
+    repository: {
+      provider: 'github',
+      owner: 'fabianabarca',
+      repo: 'dotcom',
+      branch: 'main'
     }
   }
 })

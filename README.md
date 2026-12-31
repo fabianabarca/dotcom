@@ -16,6 +16,13 @@ The site is trilingual with `@nuxtjs/i18n`: Spanish (default, no URL prefix), En
 
 All content lives in `content/{es,en,pt}/` (YAML and Markdown) with identical file names in each language folder,. Keep `type`/`category` enum keys (e.g. `journal`, `talk`) identical across languages. Entries marked `[PLACEHOLDER ...]` or with `picsum.photos` images are unknown details to replace. Search for them with `grep -rn PLACEHOLDER content app`.
 
+## Editing with Nuxt Studio
+
+[Nuxt Studio](https://nuxt.studio) is enabled (`studio` in `nuxt.config.ts`).
+
+- **Development:** run `pnpm dev` and use the floating Studio button; edits are written to the local `content/` files.
+- **Production:** deploy with `nuxt build` on a platform that supports SSR, then open `/_studio` and sign in with GitHub. Changes are committed to `fabianabarca/dotcom` on `main`. Create a GitHub OAuth App with the callback URL `<site-url>/__nuxt_studio/auth/github` and set `STUDIO_GITHUB_CLIENT_ID` and `STUDIO_GITHUB_CLIENT_SECRET` (see `.env.example`).
+
 ## Setup
 
 Make sure to install the dependencies:
