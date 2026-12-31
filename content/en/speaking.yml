@@ -1,0 +1,30 @@
+seo:
+  title: "Talks and Conversations"
+  description: "Speaking and conversations with Fabián Abarca about engineering, mobility, research, and information systems."
+title: "Talks and *conversations*"
+description: "Sharing questions and ideas is part of how I learn, work, and connect across disciplines."
+content: |
+  ## Ideas in conversation
+
+  I welcome opportunities to discuss mobility, information systems, engineering, and the work of bringing research into practice. A verified list of events and recordings can be added here as details become available.
+
+  For an invitation or a conversation about a possible topic, [get in touch](/en/contact).
+links:
+  - label: Invite me to speak
+    size: md
+events:
+  # PLACEHOLDER entries: replace with real events
+  - category: conference
+    title: "[PLACEHOLDER: conference talk title]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: conference, city]"
+    url: "#"
+  - category: talk
+    title: "[PLACEHOLDER: invited talk or seminar title]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: venue, city]"
+  - category: podcast
+    title: "[PLACEHOLDER: podcast episode title]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: podcast name]"
+    url: "#"

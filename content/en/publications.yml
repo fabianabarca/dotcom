@@ -1,0 +1,54 @@
+seo:
+  title: "Publications and Academic Work"
+  description: "Research publications, conference contributions, reports, and other academic work by Fabián Abarca."
+title: "Publications and *academic work*"
+description: "A place for the papers, conference contributions, reports, and other outputs that document the questions behind my work."
+content: |
+  ## Research made shareable
+
+  Publications make it possible to examine an idea in detail, place it in context, and invite others to build on it. This page is intended to bring together academic and technical work related to my research, including contributions beyond a single project.
+
+  Bibliographic records will appear here once titles, authors, venues, dates, and links have been verified. In the meantime, you can explore the [research themes](/en/research) or [contact me](/en/contact) about a specific topic.
+links:
+  - label: Google Scholar
+    to: "#"
+    icon: i-simple-icons-googlescholar
+    color: neutral
+    variant: outline
+    target: _blank
+  - label: ORCID
+    to: "#"
+    icon: i-simple-icons-orcid
+    color: neutral
+    variant: ghost
+    target: _blank
+publications:
+  - type: report
+    title: "InfoTP: Information systems for smart public transportation, a practical design and implementation guide"
+    authors: "Abarca, F. et al."
+    venue: "SIMOVI, University of Costa Rica. [PLACEHOLDER: confirm authors and year]"
+    year: 2025
+    url: "https://github.com/simovilab/reporte-sitp"
+  - type: software
+    title: "Databús: a real-time server implementing GTFS Schedule and Realtime"
+    authors: "Abarca, F. et al."
+    venue: "Open-source software. [PLACEHOLDER: confirm authors and year]"
+    year: 2025
+    url: "https://github.com/simovilab/databus"
+  - type: journal
+    title: "[PLACEHOLDER: article title]"
+    authors: "Abarca, F., [PLACEHOLDER: co-authors]"
+    venue: "[PLACEHOLDER: journal, volume, pages]"
+    year: 2024
+    url: "#"
+  - type: conference
+    title: "[PLACEHOLDER: paper title]"
+    authors: "Abarca, F., [PLACEHOLDER: co-authors]"
+    venue: "[PLACEHOLDER: conference proceedings]"
+    year: 2024
+    url: "#"
+  - type: thesis
+    title: "[PLACEHOLDER: supervised or authored thesis title]"
+    authors: "[PLACEHOLDER: student / advisor]"
+    venue: "[PLACEHOLDER: university]"
+    year: 2023

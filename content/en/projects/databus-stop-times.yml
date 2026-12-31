@@ -1,0 +1,7 @@
+title: Arrival time prediction
+description: Machine learning service for predicting vehicle arrival times using online and heuristic search forecasting algorithms.
+# PLACEHOLDER image: replace with a project screenshot or diagram
+image: https://picsum.photos/800/450?random=23
+url: "https://github.com/simovilab/databus-stop-times"
+tags: ["Machine learning", "Forecasting"]
+date: "2025"

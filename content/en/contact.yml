@@ -1,0 +1,24 @@
+seo:
+  title: "Contact and Collaboration"
+  description: "Contact Fabián Abarca about research, engineering, teaching, speaking, or collaboration."
+title: "Let's start *a conversation*"
+description: "Good questions and ambitious projects are rarely the work of one person. I welcome thoughtful conversations across disciplines."
+links:
+  - label: "Email me"
+    to: "mailto:fabian.abarca@ucr.ac.cr"
+    icon: i-lucide-mail
+    color: neutral
+content: |
+  ## Research and academic collaboration
+
+  If you are working on transportation, information systems, data, or a related question, I would be glad to hear what you are exploring. Students interested in research or teaching are also welcome to write.
+
+  ## Engineering and public-purpose technology
+
+  I am interested in conversations with institutions and practitioners about consulting, architecture, open standards, data infrastructure, or the practical challenges of putting complex systems to work.
+
+  ## Talks and other ideas
+
+  For a speaking invitation, a professional opportunity, or an idea that does not fit neatly into a category, send me a note. A little context about your question, organization, and timeline helps me respond.
+
+  Write to [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).

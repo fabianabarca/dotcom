@@ -1,117 +1,139 @@
 <script setup lang="ts">
-import type { ContentNavigationItem } from '@nuxt/content'
-import { findPageBreadcrumb, mapContentNavigation } from '#ui-pro/utils/content'
-
 const route = useRoute()
+const { locale, t } = useI18n()
+const localePath = useLocalePath()
 
-const { data: page } = await useAsyncData(route.path, () =>
-  queryCollection('blog').path(route.path).first()
+const postPath = `/blog/${[route.params.slug].flat().join('/')}`
+
+const { data: page } = await useAsyncData(`${locale.value}-${postPath}`, () =>
+  queryCollection(localeCollection('blog', locale.value)).where('draft', '=', false).path(postPath).first()
 )
 if (!page.value) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
-const { data: surround } = await useAsyncData(`${route.path}-surround`, () =>
-  queryCollectionItemSurroundings('blog', route.path, {
+const { data: surround } = await useAsyncData(`${locale.value}-${postPath}-surround`, () =>
+  queryCollectionItemSurroundings(localeCollection('blog', locale.value), postPath, {
     fields: ['description']
-  })
+  }).where('draft', '=', false).then(items => items.map(item => item && { ...item, path: localePath(item.path) }))
 )
 
-const navigation = inject<Ref<ContentNavigationItem[]>>('navigation', ref([]))
-const blogNavigation = computed(() => navigation.value.find(item => item.path === '/blog')?.children || [])
-
-const breadcrumb = computed(() => mapContentNavigation(findPageBreadcrumb(blogNavigation?.value, page.value)).map(({ icon, ...link }) => link))
-
-if (page.value.image) {
-  defineOgImage({ url: page.value.image })
-} else {
-  defineOgImageComponent('Blog', {
-    headline: breadcrumb.value.map(item => item.label).join(' > ')
-  }, {
-    fonts: ['Geist:400', 'Geist:600']
-  })
-}
-
 const title = page.value?.seo?.title || page.value?.title
+const image = computed(() => page.value?.image && !page.value.image.includes('picsum.photos') ? page.value.image : undefined)
 const description = page.value?.seo?.description || page.value?.description
 
 useSeoMeta({
   title,
   description,
   ogDescription: description,
-  ogTitle: title
+  ogTitle: title,
+  ogImage: image.value,
+  twitterImage: image.value
 })
 
 const articleLink = computed(() => `${window?.location}`)
 
 const formatDate = (dateString: string) => {
-  return new Date(dateString).toLocaleDateString('en-US', {
+  return new Date(dateString).toLocaleDateString(locale.value, {
     year: 'numeric',
-    month: 'short',
-    day: 'numeric'
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC'
   })
 }
 </script>
 
 <template>
-  <UMain class="mt-20 px-2">
-    <UContainer class="relative min-h-screen">
-      <UPage v-if="page">
-        <ULink
-          to="/blog"
-          class="text-sm flex items-center gap-1"
+  <article v-if="page">
+    <UContainer class="pt-6 md:pt-8">
+      <nav
+        :aria-label="t('breadcrumb')"
+        class="enter flex items-baseline gap-2 annotation text-muted"
+      >
+        <NuxtLink
+          :to="localePath('index')"
+          class="transition-colors hover:text-primary"
         >
-          <UIcon name="lucide:chevron-left" />
-          Blog
-        </ULink>
-        <div class="flex flex-col gap-3 mt-8">
-          <div class="flex text-xs text-muted items-center justify-center gap-2">
-            <span v-if="page.date">
-              {{ formatDate(page.date) }}
-            </span>
-            <span v-if="page.date && page.minRead">
-              -
-            </span>
-            <span v-if="page.minRead">
-              {{ page.minRead }} MIN READ
-            </span>
-          </div>
-          <NuxtImg
-            :src="page.image"
-            :alt="page.title"
-            class="rounded-lg w-full h-[300px] object-cover object-center"
-          />
-          <h1 class="text-4xl text-center font-medium max-w-3xl mx-auto mt-4">
-            {{ page.title }}
-          </h1>
-          <p class="text-muted text-center max-w-2xl mx-auto">
+          {{ t('nav.home') }}
+        </NuxtLink>
+        <span aria-hidden="true">/</span>
+        <NuxtLink
+          :to="localePath('blog')"
+          class="text-highlighted transition-colors hover:text-primary"
+        >
+          {{ t('blog.back') }}
+        </NuxtLink>
+      </nav>
+
+      <header class="mt-12 md:mt-20">
+        <p
+          class="enter flex items-center gap-3 annotation text-muted"
+          style="--enter-step: 1"
+        >
+          <time
+            v-if="page.date"
+            :datetime="new Date(page.date).toISOString().slice(0, 10)"
+          >{{ formatDate(page.date) }}</time>
+          <span
+            v-if="page.date && page.minRead"
+            aria-hidden="true"
+          >·</span>
+          <span v-if="page.minRead">{{ t('blog.minRead', { n: page.minRead }) }}</span>
+        </p>
+        <h1
+          class="enter mt-6 max-w-[18ch] font-serif text-[clamp(2.75rem,7vw,6rem)] leading-[0.98] tracking-[-0.02em] text-highlighted"
+          style="--enter-step: 2"
+        >
+          {{ page.title }}
+        </h1>
+      </header>
+
+      <div
+        class="enter-rule mt-10 h-px bg-inverted md:mt-14"
+        style="--enter-step: 3"
+      />
+
+      <div class="grid-editorial gap-y-10 pt-6 md:pt-8">
+        <aside class="col-span-4 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 annotation text-muted md:col-span-4 md:block md:space-y-3 lg:sticky lg:top-[calc(var(--ui-header-height)+1.5rem)] lg:self-start">
+          <p
+            v-if="page.author?.name"
+            class="text-highlighted"
+          >
+            {{ t('blog.by', { name: page.author.name }) }}
+          </p>
+          <button
+            type="button"
+            class="cursor-pointer uppercase underline decoration-(--ui-border-accented) underline-offset-4 transition-colors hover:text-primary"
+            @click="copyToClipboard(articleLink, t('blog.linkCopied'))"
+          >
+            {{ t('blog.copyLink') }}
+          </button>
+        </aside>
+
+        <div class="col-span-4 md:col-span-8 md:col-start-5 lg:col-span-7 lg:col-start-6">
+          <p class="max-w-2xl text-deck text-toned">
             {{ page.description }}
           </p>
-          <div class="flex items-center justify-center gap-2 mt-2">
-            <UUser
-              orientation="vertical"
-              color="neutral"
-              variant="outline"
-              class="justify-center items-center text-center"
-              v-bind="page.author"
-            />
-          </div>
-        </div>
-        <UPageBody class="max-w-3xl mx-auto">
-          <ContentRenderer
-            v-if="page.body"
-            :value="page"
+          <NuxtImg
+            v-if="image"
+            :src="image"
+            :alt="page.title"
+            class="mt-10 aspect-16/9 w-full object-cover"
           />
-
-          <div class="flex items-center justify-end gap-2 text-sm text-muted">
-            <UButton
-              size="sm"
-              variant="link"
-              color="neutral"
-              label="Copy link"
-              @click="copyToClipboard(articleLink, 'Article link copied to clipboard')"
+          <div class="prose-article mt-10 max-w-[42rem]">
+            <AppMarkdown
+              v-if="page.rawbody"
+              :value="page.rawbody"
             />
           </div>
-          <UContentSurround :surround />
-        </UPageBody>
-      </UPage>
+          <UContentSurround
+            :surround
+            class="mt-16"
+            :ui="{
+              link: 'px-0 py-6 border-0 border-t border-inverted hover:bg-transparent',
+              linkLeading: 'rounded-none ring-0 bg-transparent p-0 group-hover:bg-transparent',
+              linkTitle: 'text-lg tracking-tight'
+            }"
+          />
+        </div>
+      </div>
     </UContainer>
-  </UMain>
+  </article>
 </template>

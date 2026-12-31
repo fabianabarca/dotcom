@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const colorMode = useColorMode()
+const { t } = useI18n()
 
 const nextTheme = computed(() => (colorMode.value === 'dark' ? 'light' : 'dark'))
 
@@ -8,7 +9,7 @@ const switchTheme = () => {
 }
 
 const startViewTransition = (event: MouseEvent) => {
-  if (!document.startViewTransition) {
+  if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     switchTheme()
     return
   }
@@ -46,16 +47,16 @@ const startViewTransition = (event: MouseEvent) => {
 <template>
   <ClientOnly>
     <UButton
-      :aria-label="`Switch to ${nextTheme} mode`"
+      :aria-label="t('theme.switch', { mode: nextTheme })"
       :icon="`i-lucide-${nextTheme === 'dark' ? 'sun' : 'moon'}`"
       color="neutral"
       variant="ghost"
       size="sm"
-      class="rounded-full"
+      square
       @click="startViewTransition"
     />
     <template #fallback>
-      <div class="size-4" />
+      <div class="size-7" />
     </template>
   </ClientOnly>
 </template>

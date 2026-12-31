@@ -1,26 +1,40 @@
-# Nuxt Portfolio Template
+# Fabián Abarca: Academic Website
 
-[![Nuxt UI Pro](https://img.shields.io/badge/Made%20with-Nuxt%20UI%20Pro-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com/pro)
-[![Deploy to NuxtHub](https://img.shields.io/badge/Deploy%20to-NuxtHub-00DC82?logo=nuxt&labelColor=020420)](https://hub.nuxt.com/new?repo=nuxt-ui-pro/portfolio)
+Personal academic website of Fabián Abarca Calderón, professor at the School of Electrical Engineering of the University of Costa Rica and head of the Intelligent Mobility Systems Laboratory (SIMOVI). Built from the [Nuxt UI portfolio template](https://github.com/nuxt-ui-pro/portfolio).
 
-Use this template to create your own portfolio with [Nuxt UI Pro](https://ui.nuxt.com/pro).
+## Sections
 
-- [Live demo](https://portfolio-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/getting-started/installation/pro/nuxt)
+- **Home**: nameplate and introduction, contents index, areas of work, featured projects, published notes, profile, and completed FAQ answers
+- **Research** (`/investigacion`, `/en/research`, `/pt/pesquisa`): research themes and methods
+- **Projects** (`/proyectos`, `/en/projects`, `/pt/projetos`): initiatives and portfolio
+- **Publications**, **Teaching**, **Ideas and Notes**, **Talks**, **About**, **Contact**
 
-<a href="https://portfolio-template.nuxt.dev/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://assets.hub.nuxt.com/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJodHRwczovL3BvcnRmb2xpby10ZW1wbGF0ZS5udXh0LmRldiIsImlhdCI6MTc0NTkzNDczMX0.XDWnQoyVy3XVtKQD6PLQ8RFUwr4yr1QnVwPxRrjCrro.jpg?theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://assets.hub.nuxt.com/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJodHRwczovL3BvcnRmb2xpby10ZW1wbGF0ZS5udXh0LmRldiIsImlhdCI6MTc0NTkzNDczMX0.XDWnQoyVy3XVtKQD6PLQ8RFUwr4yr1QnVwPxRrjCrro.jpg?theme=light">
-    <img alt="Nuxt Portfolio Template" src="https://assets.hub.nuxt.com/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJodHRwczovL3BvcnRmb2xpby10ZW1wbGF0ZS5udXh0LmRldiIsImlhdCI6MTc0NTkzNDczMX0.XDWnQoyVy3XVtKQD6PLQ8RFUwr4yr1QnVwPxRrjCrro.jpg">
-  </picture>
-</a>
+See the [content strategy](docs/content-strategy.md) for positioning, audiences, editorial directions, and details still requiring confirmation.
 
-## Quick Start
+## Design
 
-```bash [Terminal]
-npx nuxi init -t github:nuxt-ui-pro/portfolio
-```
+The visual identity is documented in the [art direction](docs/art-direction.md): palette, typography, grid, components, figures, and motion. Design tokens live in `app/assets/css/main.css` and component defaults in `app/app.config.ts`.
+
+- Wrap a phrase of a page `title` in asterisks to set it in serif italic, for example `"Ideas *and notes*"`.
+- To show a portrait in the homepage hero and on the About page, add the photograph to `public/` and set `global.portrait.src` in `app/app.config.ts`. Until then the hero shows a construction drawing of the FA monogram.
+- `global.location` in `app/app.config.ts` sets the location line shown in the hero and footer.
+
+Markdown is rendered with [Comark](https://comark.dev) (`@comark/vue`) through `app/components/AppMarkdown.vue`; `mermaid` code blocks are drawn with [Pele](https://pele.run) via `comark-pele`.
+
+## Editing content
+
+The site is trilingual with `@nuxtjs/i18n`: Spanish (default, no URL prefix), English (`/en`) and Portuguese (`/pt`). Page slugs are translated (e.g. `/investigacion`, `/en/research`, `/pt/pesquisa`); they are configured in `nuxt.config.ts` (`i18n.customRoutes`/`pages`). UI strings live in `i18n/locales/*.json`.
+
+All content lives in `content/{es,en,pt}/` (YAML and Markdown) with identical file names in each language folder. Keep `type`/`category` enum keys (e.g. `journal`, `talk`) identical across languages. Publications, courses, talks, and FAQ answers containing `PLACEHOLDER` are hidden; placeholder images from `picsum.photos` are also hidden. The About page keeps unfinished copy in the non-rendered `draftContent` field. Replace the unknown details before publishing them. Blog posts with `draft: true` are excluded from listings, search, and direct access; remove the flag or set it to `false` when ready to publish.
+
+These visibility controls are not access controls: content collection data can still be downloaded. Do not put private information in content files.
+
+## Editing with Nuxt Studio
+
+[Nuxt Studio](https://nuxt.studio) is enabled (`studio` in `nuxt.config.ts`).
+
+- **Development:** run `pnpm dev` and use the floating Studio button; edits are written to the local `content/` files.
+- **Production:** deploy with `nuxt build` on a platform that supports SSR, then open `/_studio` and sign in with GitHub. Changes are committed to `fabianabarca/dotcom` on `main`. Create a GitHub OAuth App with the callback URL `<site-url>/__nuxt_studio/auth/github` and set `STUDIO_GITHUB_CLIENT_ID` and `STUDIO_GITHUB_CLIENT_SECRET` (see `.env.example`).
 
 ## Setup
 
@@ -52,7 +66,14 @@ Locally preview production build:
 pnpm preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Deployment
+
+The site is deployed on [Vercel](https://vercel.com) at <https://fabianabarca.com>. Vercel detects Nuxt and needs no configuration file.
+
+- **Production** deploys from `main`; every other branch and pull request gets a preview deployment.
+- The canonical URL is set in `nuxt.config.ts` (`site.url`).
+- To edit with Nuxt Studio in production, add `STUDIO_GITHUB_CLIENT_ID` and `STUDIO_GITHUB_CLIENT_SECRET` to the Vercel project's environment variables (see `.env.example`).
+- DNS: point the apex domain and `www` to Vercel with the records shown under the project's **Domains** settings.
 
 ## Renovate integration
 

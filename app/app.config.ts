@@ -1,52 +1,86 @@
 export default defineAppConfig({
   global: {
-    picture: {
-      dark: 'https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      light: 'https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      alt: 'My profile picture'
+    name: 'Fabián Abarca Calderón',
+    email: 'fabian.abarca@ucr.ac.cr',
+    // Set `src` to an authentic photograph (for example `/images/portrait.jpg`)
+    // to show it in the homepage hero and on the About page.
+    portrait: {
+      src: '',
+      alt: 'Fabián Abarca Calderón'
     },
-    meetingLink: 'https://cal.com/',
-    email: 'ui-pro@nuxt.com',
-    available: true
+    location: {
+      label: 'San José, Costa Rica',
+      coordinates: '9.94° N, 84.05° W'
+    }
   },
   ui: {
     colors: {
-      primary: 'blue',
-      neutral: 'neutral'
-    }
-  },
-  uiPro: {
-    pageHero: {
+      primary: 'cobalt',
+      neutral: 'ink'
+    },
+    container: {
+      base: 'px-5 sm:px-8 lg:px-10'
+    },
+    button: {
       slots: {
-        container: 'py-18 sm:py-24 lg:py-32',
-        title: 'mx-auto max-w-xl text-pretty text-3xl sm:text-4xl lg:text-5xl',
-        description: 'mt-2 text-md mx-auto max-w-2xl text-pretty sm:text-md text-muted'
+        base: 'rounded-none font-medium tracking-tight'
+      },
+      variants: {
+        size: {
+          md: { base: 'px-4 py-2.5 text-sm gap-2' },
+          lg: { base: 'px-5 py-3 text-sm gap-2.5' }
+        }
+      }
+    },
+    accordion: {
+      slots: {
+        item: 'border-b border-default last:border-b',
+        trigger: 'py-5 text-lg font-medium tracking-tight rounded-none hover:text-primary transition-colors',
+        body: 'text-base pb-6 text-toned max-w-2xl'
+      }
+    },
+    prose: {
+      h2: {
+        slots: {
+          base: 'text-2xl sm:text-[1.75rem] font-semibold tracking-[-0.025em] leading-[1.1]',
+          leading: 'hidden lg:hidden',
+          link: 'lg:after:hidden'
+        }
+      },
+      h3: {
+        slots: {
+          base: 'text-xl font-semibold tracking-[-0.02em] mt-10 mb-3',
+          leading: 'hidden lg:hidden',
+          link: 'lg:after:hidden'
+        }
+      },
+      p: {
+        base: 'my-5 text-[1.0625rem] sm:text-lg leading-[1.65] text-default'
+      },
+      a: {
+        base: 'text-highlighted font-normal border-b-0 underline decoration-1 underline-offset-[0.3em] decoration-primary hover:text-primary hover:decoration-2'
+      },
+      strong: {
+        base: 'font-semibold text-highlighted'
+      },
+      ul: {
+        base: 'list-none ps-0 my-6 border-t border-default'
+      },
+      li: {
+        base: 'my-0 ps-0 py-3 border-b border-default text-[1.0625rem] leading-[1.6]'
+      },
+      blockquote: {
+        base: 'border-s-0 ps-0 my-10 font-serif italic text-3xl leading-[1.15] text-highlighted'
       }
     }
   },
   footer: {
-    credits: `Copyright © ${new Date().getFullYear()}`,
-    colorMode: false,
     links: [{
-      'icon': 'i-simple-icons-nuxtdotjs',
-      'to': 'https://nuxt.com',
-      'target': '_blank',
-      'aria-label': 'Nuxt Website'
+      label: 'GitHub',
+      to: 'https://github.com/fabianabarca'
     }, {
-      'icon': 'i-simple-icons-discord',
-      'to': 'https://discord.com/invite/ps2h6QT',
-      'target': '_blank',
-      'aria-label': 'Nuxt UI on Discord'
-    }, {
-      'icon': 'i-simple-icons-x',
-      'to': 'https://x.com/nuxt_js',
-      'target': '_blank',
-      'aria-label': 'Nuxt on X'
-    }, {
-      'icon': 'i-simple-icons-github',
-      'to': 'https://github.com/nuxt/ui',
-      'target': '_blank',
-      'aria-label': 'Nuxt UI on GitHub'
+      label: 'SIMOVI on GitHub',
+      to: 'https://github.com/simovilab'
     }]
   }
 })

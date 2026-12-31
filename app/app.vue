@@ -1,7 +1,13 @@
 <script setup lang="ts">
-const colorMode = useColorMode()
+import { en, es, pt } from '@nuxt/ui/locale'
 
-const color = computed(() => colorMode.value === 'dark' ? '#020618' : 'white')
+const colorMode = useColorMode()
+const { locale } = useI18n()
+
+const uiLocales = { en, es, pt }
+const uiLocale = computed(() => uiLocales[locale.value as keyof typeof uiLocales])
+
+const color = computed(() => colorMode.value === 'dark' ? '#181715' : '#f6f3eb')
 
 useHead({
   meta: [
@@ -10,43 +16,30 @@ useHead({
     { key: 'theme-color', name: 'theme-color', content: color }
   ],
   link: [
-    { rel: 'icon', href: '/favicon.ico' }
+    { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
+    { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }
   ],
   htmlAttrs: {
-    lang: 'en'
+    lang: locale
   }
 })
 
 useSeoMeta({
-  titleTemplate: '%s - Nuxt Portfolio Template',
-  ogImage: 'https://assets.hub.nuxt.com/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJodHRwczovL3BvcnRmb2xpby10ZW1wbGF0ZS5udXh0LmRldiIsImlhdCI6MTc0NTkzNDczMX0.XDWnQoyVy3XVtKQD6PLQ8RFUwr4yr1QnVwPxRrjCrro.jpg?theme=light',
-  twitterImage: 'https://assets.hub.nuxt.com/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJodHRwczovL3BvcnRmb2xpby10ZW1wbGF0ZS5udXh0LmRldiIsImlhdCI6MTc0NTkzNDczMX0.XDWnQoyVy3XVtKQD6PLQ8RFUwr4yr1QnVwPxRrjCrro.jpg?theme=light',
+  titleTemplate: '%s - Fabián Abarca',
   twitterCard: 'summary_large_image'
 })
 
-const [{ data: navigation }, { data: files }] = await Promise.all([
-  useAsyncData('navigation', () => {
-    return Promise.all([
-      queryCollectionNavigation('blog')
-    ])
-  }, {
-    transform: data => data.flat()
-  }),
-  useLazyAsyncData('search', () => {
-    return Promise.all([
-      queryCollectionSearchSections('blog')
-    ])
-  }, {
-    server: false,
-    transform: data => data.flat()
-  })
-])
+const { navigation, files } = await useSiteSearch()
+const navLinks = useNavLinks()
 </script>
 
 <template>
-  <UApp>
+  <UApp :locale="uiLocale">
     <NuxtLayout>
-      <UMain class="relative">
+      <UMain
+        id="main"
+        class="relative"
+      >
         <NuxtPage />
       </UMain>
     </NuxtLayout>

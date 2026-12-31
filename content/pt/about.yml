@@ -1,0 +1,39 @@
+seo:
+  title: "Sobre Fabián Abarca"
+  description: "Conheça Fabián Abarca, engenheiro eletricista e professor da UCR que conecta pesquisa, arquitetura de sistemas e tecnologia de interesse público."
+title: "Curiosidade, sistemas e *a prática de construir*"
+description: "Sou Fabián Abarca, engenheiro eletricista e professor. Interessa-me o caminho entre compreender um sistema complexo e fazê-lo funcionar."
+content: |
+  Sou engenheiro eletricista e professor da **Escola de Engenharia Elétrica da Universidade da Costa Rica**. Meu trabalho transita entre pesquisa, software, dados e as decisões práticas necessárias para levar uma tecnologia ao mundo real.
+
+  ## Um olhar de engenheiro
+
+  Gosto de perguntas que atravessam áreas: como um modelo de dados se transforma em uma interface útil, como sistemas projetados separadamente se comunicam e como manter uma arquitetura compreensível à medida que suas responsabilidades crescem. Procuro cuidar dos detalhes sem perder de vista as pessoas e instituições a quem um sistema deve servir.
+
+  ## Da pesquisa aos sistemas
+
+  Lidero o SIMOVI, Laboratório de Sistemas Inteligentes de Mobilidade, onde o transporte público reúne muitos desses interesses. O trabalho conecta sistemas de informação e padrões abertos a questões de mobilidade e instituições públicas. Minha pesquisa de doutorado explora o projeto de sistemas de informação para transporte e a análise de seus dados.
+
+  ## Interesses que se encontram
+
+  Além de um projeto específico, acompanho ideias em sistemas distribuídos, engenharia de dados, aprendizado de máquina, tecnologias semânticas e infraestrutura pública digital. Vejo o ensino e a escrita como formas de examinar essas ideias, explicá-las com clareza e continuar aprendendo em diálogo com outras pessoas.
+
+  Conheça minha [pesquisa](/pt/pesquisa) e meus [projetos](/pt/projetos), ou [entre em contato](/pt/contato).
+draftContent: |
+  [PLACEHOLDER: interesses de pesquisa, questões atuais e visão de longo prazo.]
+
+  ### Formação
+
+  - [PLACEHOLDER: Ph.D., área, instituição, ano]
+  - M.Sc., [PLACEHOLDER: área, instituição, ano]
+  - [PLACEHOLDER: Bacharelado em Engenharia, instituição, ano]
+
+  ### Além do laboratório
+
+  [PLACEHOLDER: interesses pessoais, projetos comunitários, participação em código aberto.]
+images:
+  # PLACEHOLDER: substituir por fotos próprias
+  - src: https://picsum.photos/600/800?random=11
+    alt: "PLACEHOLDER: no laboratório"
+  - src: https://picsum.photos/600/800?random=12
+    alt: "PLACEHOLDER: em um congresso"

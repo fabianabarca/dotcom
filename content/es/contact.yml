@@ -1,0 +1,24 @@
+seo:
+  title: "Contacto y colaboración"
+  description: "Contacte a Fabián Abarca sobre investigación, ingeniería, docencia, charlas o colaboración."
+title: "*Conversemos*"
+description: "Las buenas preguntas y los proyectos ambiciosos rara vez son obra de una sola persona. Me interesa conversar con personas de distintas disciplinas."
+links:
+  - label: "Escríbame"
+    to: "mailto:fabian.abarca@ucr.ac.cr"
+    icon: i-lucide-mail
+    color: neutral
+content: |
+  ## Investigación y colaboración académica
+
+  Si trabaja en transporte, sistemas de información, datos o un tema relacionado, me gustaría conocer sus preguntas. También pueden escribirme estudiantes con interés en investigación o docencia.
+
+  ## Ingeniería y tecnología de interés público
+
+  Me interesa conversar con instituciones y profesionales sobre consultoría, arquitectura, estándares abiertos, infraestructura de datos y los retos prácticos de poner sistemas complejos en funcionamiento.
+
+  ## Charlas y otras ideas
+
+  Para una invitación a participar en una charla, una oportunidad profesional o una idea que no encaje en estas categorías, envíeme un mensaje. Un poco de contexto sobre el tema, la organización y los plazos me ayudará a responder.
+
+  Puede escribirme a [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).

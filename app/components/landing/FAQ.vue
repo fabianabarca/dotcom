@@ -1,63 +1,61 @@
 <script setup lang="ts">
-import type { IndexCollectionItem } from '@nuxt/content'
+import type { IndexEsCollectionItem as IndexCollectionItem } from '@nuxt/content'
 
 const props = defineProps<{
   page: IndexCollectionItem
 }>()
 
-const items = computed(() => {
-  return props.page.faq?.categories.map((faq) => {
-    return {
-      label: faq.title,
-      key: faq.title.toLowerCase(),
-      questions: faq.questions
-    }
-  })
-})
+const { t } = useI18n()
 
-const ui = {
-  root: 'flex items-center gap-4 w-full',
-  list: 'relative flex bg-transparent dark:bg-transparent gap-2 px-0',
-  indicator: 'absolute top-[4px] duration-200 ease-out focus:outline-none rounded-lg bg-elevated/60',
-  trigger: 'px-3 py-2 rounded-lg hover:bg-muted/50 data-[state=active]:text-highlighted data-[state=inactive]:text-muted',
-  label: 'truncate'
-}
+const categories = computed(() => {
+  return props.page.faq?.categories.map(category => ({
+    title: category.title,
+    questions: category.questions.filter(question => !hasPlaceholder(question.label, question.content))
+  })).filter(category => category.questions.length > 0) || []
+})
 </script>
 
 <template>
-  <UPageSection
-    :title="page.faq.title"
-    :description="page.faq.description"
-    :ui="{
-      container: 'px-0 !pt-0 gap-4 sm:gap-4',
-      title: 'text-left text-xl sm:text-xl lg:text-2xl font-medium',
-      description: 'text-left mt-2 text-sm sm:text-md lg:text-sm text-muted'
-    }"
+  <section
+    v-if="categories.length"
+    class="section-t"
   >
-    <UTabs
-      :items
-      orientation="horizontal"
-      :ui
-    >
-      <template #content="{ item }">
-        <UPageAccordion
-          trailing-icon="lucide:plus"
-          :items="item.questions"
-          :ui="{
-            item: 'border-none',
-            trigger: 'mb-2 border-0 group px-4 transform-gpu rounded-lg bg-elevated/60 will-change-transform hover:bg-muted/50',
-            trailingIcon: 'group-data-[state=closed]:rotate-0 group-data-[state=open]:rotate-135'
-          }"
-        >
-          <template #body="{ item: _item }">
-            <MDC
-              :value="_item.content"
-              unwrap="p"
-              class="px-4"
-            />
-          </template>
-        </UPageAccordion>
-      </template>
-    </UTabs>
-  </UPageSection>
+    <UContainer>
+      <SectionLabel :label="t('home.labels.questions')" />
+
+      <div class="grid-editorial mt-10 gap-y-10 md:mt-14">
+        <div class="reveal col-span-4 md:col-span-5">
+          <h2 class="text-title text-highlighted">
+            {{ page.faq.title }}
+          </h2>
+          <p class="mt-6 max-w-md text-deck text-toned">
+            {{ page.faq.description }}
+          </p>
+        </div>
+
+        <div class="col-span-4 space-y-10 md:col-span-6 md:col-start-7">
+          <div
+            v-for="category in categories"
+            :key="category.title"
+          >
+            <h3 class="border-b border-inverted pb-3 annotation text-muted">
+              {{ category.title }}
+            </h3>
+            <UAccordion
+              :items="category.questions"
+              trailing-icon="i-lucide-plus"
+              :ui="{ trailingIcon: 'group-data-[state=open]:rotate-45' }"
+            >
+              <template #body="{ item }">
+                <AppMarkdown
+                  :value="item.content"
+                  unwrap
+                />
+              </template>
+            </UAccordion>
+          </div>
+        </div>
+      </div>
+    </UContainer>
+  </section>
 </template>

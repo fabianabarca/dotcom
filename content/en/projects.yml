@@ -1,0 +1,33 @@
+seo:
+  title: "Projects and Initiatives"
+  description: "Explore SIMOVI, Infobús, InfoTP, and other work connecting information systems, engineering, and mobility."
+title: "Projects: *ideas put to work*"
+description: "These initiatives connect research questions with the practical work of designing information systems, software, and shared infrastructure."
+links:
+  - label: "Let's collaborate"
+    color: "neutral"
+  - label: 'Email me'
+content: |
+  ## SIMOVI
+
+  **Role:** laboratory lead. **Status:** ongoing research and development.
+
+  The Intelligent Mobility Systems Laboratory brings together applied research and engineering around public transportation. Its work addresses a recurring challenge: useful information depends on data, systems, and organizations that can work together. At SIMOVI I help connect research questions, architectural decisions, and collaboration with transportation stakeholders.
+
+  ## Infobús
+
+  **Role:** information systems design and development. **Status:** in development.
+
+  Infobús is part of an initiative to make transportation information useful across different audiences and channels. The work explores how scheduled and real-time data can be collected, processed, and shared with passengers, operators, and public authorities. Open standards and interoperable interfaces guide the approach; the scope and deployment of individual capabilities are still evolving.
+
+  ## InfoTP
+
+  **Role:** research and systems architecture. **Status:** ongoing work.
+
+  InfoTP is part of the broader effort to understand and design public transportation information infrastructure. It brings questions of data structures, communications, integration, and the practical design of information systems into a shared conversation. The aim is to connect technical choices with the needs and constraints of real transportation systems.
+
+  ## How I approach the work
+
+  Depending on the problem, the technical work may involve GTFS and GTFS Realtime, Python and Django, spatial and time-series databases, messaging, APIs, machine learning, and semantic models. These are tools rather than ends in themselves: the architecture should follow the problem and remain understandable to the people who maintain it.
+
+  The projects below are additional work from the existing portfolio. Their specific roles and current status still need confirmation. To discuss an initiative, [get in touch](/en/contact).

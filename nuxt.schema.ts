@@ -26,33 +26,54 @@ export default defineNuxtSchema({
           title: 'Email',
           description: 'Your email address.',
           icon: 'lucide:mail',
-          default: 'ui-pro@nuxt.com'
+          default: 'fabian.abarca@ucr.ac.cr'
         }),
-        picture: group({
-          title: 'Picture',
-          description: 'Your profile picture.',
+        name: field({
+          type: 'string',
+          title: 'Name',
+          description: 'Full name, set as the homepage nameplate.',
+          icon: 'lucide:signature',
+          default: 'Fabián Abarca Calderón'
+        }),
+        portrait: group({
+          title: 'Portrait',
+          description: 'An authentic photograph for the homepage hero and the About page. Leave the source empty to show the monogram drawing instead.',
           icon: 'lucide:user',
           fields: {
-            dark: field({
+            src: field({
               type: 'string',
-              title: 'Dark mode',
-              description: 'Your profile picture in dark mode.',
-              icon: 'lucide:moon',
-              default: 'https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
-            }),
-            light: field({
-              type: 'string',
-              title: 'Light mode',
-              description: 'Your profile picture in light mode.',
-              icon: 'lucide:sun',
-              default: 'https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
+              title: 'Source',
+              description: 'Path or URL of the photograph.',
+              icon: 'lucide:image',
+              default: ''
             }),
             alt: field({
               type: 'string',
               title: 'Alt text',
-              description: 'Your profile picture alt text.',
-              icon: 'lucide:image',
-              default: 'My profile picture'
+              description: 'Text alternative for the photograph.',
+              icon: 'lucide:text',
+              default: 'Fabián Abarca Calderón'
+            })
+          }
+        }),
+        location: group({
+          title: 'Location',
+          description: 'Location line shown in the hero and footer.',
+          icon: 'lucide:map-pin',
+          fields: {
+            label: field({
+              type: 'string',
+              title: 'Place',
+              description: 'City and country.',
+              icon: 'lucide:map-pin',
+              default: 'San José, Costa Rica'
+            }),
+            coordinates: field({
+              type: 'string',
+              title: 'Coordinates',
+              description: 'Latitude and longitude, as displayed.',
+              icon: 'lucide:crosshair',
+              default: '9.94° N, 84.05° W'
             })
           }
         })
@@ -73,16 +94,16 @@ export default defineNuxtSchema({
               title: 'Primary',
               description: 'Primary color of your UI.',
               icon: 'i-mdi-palette-outline',
-              default: 'green',
-              required: ['red', 'orange', 'amber', 'yellow', 'lime', 'green', 'emerald', 'teal', 'cyan', 'sky', 'blue', 'indigo', 'violet', 'purple', 'fuchsia', 'pink', 'rose']
+              default: 'cobalt',
+              required: ['cobalt', 'red', 'orange', 'amber', 'yellow', 'lime', 'green', 'emerald', 'teal', 'cyan', 'sky', 'blue', 'indigo', 'violet', 'purple', 'fuchsia', 'pink', 'rose']
             }),
             neutral: field({
               type: 'string',
               title: 'Neutral',
               description: 'Neutral color of your UI.',
               icon: 'i-mdi-palette-outline',
-              default: 'slate',
-              required: ['slate', 'gray', 'zinc', 'neutral', 'stone']
+              default: 'ink',
+              required: ['ink', 'slate', 'gray', 'zinc', 'neutral', 'stone']
             })
           }
         }),
@@ -156,13 +177,6 @@ export default defineNuxtSchema({
       description: 'Footer configuration.',
       icon: 'i-mdi-page-layout-footer',
       fields: {
-        credits: field({
-          type: 'string',
-          title: 'Footer credits section',
-          description: 'Text to display as credits in the footer.',
-          icon: 'i-mdi-circle-edit-outline',
-          default: ''
-        }),
         links: field({
           type: 'array',
           title: 'Links',

@@ -8,45 +8,39 @@ defineProps({
   }
 })
 
+const { locale, t } = useI18n()
+
 useHead({
   htmlAttrs: {
-    lang: 'en'
+    lang: locale
   }
 })
 
 useSeoMeta({
-  title: 'Page not found',
-  description: 'We are sorry but this page could not be found.'
+  title: t('error.title'),
+  description: t('error.description')
 })
 
-const [{ data: navigation }, { data: files }] = await Promise.all([
-  useAsyncData('navigation', () => {
-    return Promise.all([
-      queryCollectionNavigation('blog')
-    ])
-  }, {
-    transform: data => data.flat()
-  }),
-  useLazyAsyncData('search', () => {
-    return Promise.all([
-      queryCollectionSearchSections('blog')
-    ])
-  }, {
-    server: false,
-    transform: data => data.flat()
-  })
-])
+const { navigation, files } = await useSiteSearch()
+const navLinks = useNavLinks()
 </script>
 
 <template>
-  <div>
+  <div class="flex min-h-screen flex-col">
     <AppHeader :links="navLinks" />
 
     <UMain>
       <UContainer>
-        <UPage>
-          <UError :error="error" />
-        </UPage>
+        <UError
+          :error="error"
+          :ui="{
+            root: 'items-start text-left',
+            statusCode: 'annotation text-primary',
+            statusMessage: 'mt-6 text-headline',
+            message: 'mt-6 text-deck text-toned',
+            links: 'justify-start'
+          }"
+        />
       </UContainer>
     </UMain>
 

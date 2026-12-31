@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "Home",
+    "research": "Research",
+    "projects": "Projects",
+    "publications": "Publications",
+    "teaching": "Teaching",
+    "blog": "Ideas & Notes",
+    "talks": "Talks",
+    "about": "About",
+    "contact": "Contact",
+    "more": "More"
+  },
+  "language": "Language",
+  "theme": {
+    "switch": "Switch to {mode} mode"
+  },
+  "hero": {
+    "contact": "Get in touch",
+    "available": "Open to collaborations",
+    "unavailable": "Not available at the moment",
+    "contents": "Contents",
+    "figure": "Fig. 01 — FA monogram: one form, rotated 45°",
+    "portrait": "Fig. 01 — {name}"
+  },
+  "projects": {
+    "featured": "Featured projects",
+    "viewAll": "View all projects",
+    "other": "Other work",
+    "status": {
+      "in-progress": "In development",
+      "exploratory": "Exploratory",
+      "completed": "Completed",
+      "unknown": "Status to be confirmed"
+    },
+    "view": "View project"
+  },
+  "content": {
+    "publicationsEmpty": "No verified publications are listed yet.",
+    "coursesEmpty": "Course details are awaiting confirmation.",
+    "notesEmpty": "No notes have been published yet.",
+    "talksEmpty": "No verified events are listed yet."
+  },
+  "blog": {
+    "back": "Ideas & Notes",
+    "readArticle": "Read article",
+    "minRead": "{n} min read",
+    "copyLink": "Copy link",
+    "linkCopied": "Article link copied to clipboard",
+    "by": "By {name}"
+  },
+  "talks": {
+    "conference": "Conferences",
+    "talk": "Live talks",
+    "podcast": "Podcasts",
+    "watch": "Watch",
+    "listen": "Listen"
+  },
+  "publicationTypes": {
+    "journal": "Journal article",
+    "conference": "Conference paper",
+    "report": "Report",
+    "thesis": "Thesis",
+    "software": "Dataset & software"
+  },
+  "error": {
+    "title": "Page not found",
+    "description": "We are sorry but this page could not be found."
+  },
+  "footer": {
+    "credits": "© {year} Fabián Abarca Calderón",
+    "cta": {
+      "label": "Contact",
+      "title": "Let's start *a conversation*",
+      "more": "Ways to collaborate"
+    },
+    "index": "Index",
+    "elsewhere": "Elsewhere",
+    "colophon": {
+      "title": "Colophon",
+      "text": "Set in Schibsted Grotesk, Instrument Serif and Inconsolata. Built with Nuxt."
+    },
+    "top": "Back to top"
+  },
+  "skip": "Skip to content",
+  "site": {
+    "kind": "Personal site and notebook",
+    "disciplines": "Engineering — Research — Teaching"
+  },
+  "home": {
+    "labels": {
+      "work": "Focus",
+      "projects": "Selected work",
+      "notes": "Writing",
+      "about": "Profile",
+      "questions": "Questions"
+    },
+    "aboutLink": "More about me",
+    "notesLink": "All ideas and notes",
+    "figure": "Fig. 02 — A system with feedback"
+  },
+  "teaching": {
+    "courses": "Courses"
+  },
+  "breadcrumb": "Breadcrumb"
+}

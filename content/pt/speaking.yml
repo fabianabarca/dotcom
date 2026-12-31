@@ -1,0 +1,30 @@
+seo:
+  title: "Palestras e conversas"
+  description: "Palestras e conversas com Fabián Abarca sobre engenharia, mobilidade, pesquisa e sistemas de informação."
+title: "Palestras e *conversas*"
+description: "Compartilhar perguntas e ideias faz parte de como aprendo, trabalho e conecto diferentes áreas."
+content: |
+  ## Ideias em conversa
+
+  Tenho interesse em conversar sobre mobilidade, sistemas de informação, engenharia e o trabalho de levar a pesquisa à prática. Uma lista verificada de eventos e gravações poderá ser incluída aqui quando os detalhes estiverem disponíveis.
+
+  Para um convite ou uma conversa sobre um possível tema, [entre em contato](/pt/contato).
+links:
+  - label: Convide-me para palestrar
+    size: md
+events:
+  # PLACEHOLDER: substituir por eventos reais
+  - category: conference
+    title: "[PLACEHOLDER: título da apresentação]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: congresso, cidade]"
+    url: "#"
+  - category: talk
+    title: "[PLACEHOLDER: título da palestra ou seminário convidado]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: local, cidade]"
+  - category: podcast
+    title: "[PLACEHOLDER: título do episódio]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: nome do podcast]"
+    url: "#"

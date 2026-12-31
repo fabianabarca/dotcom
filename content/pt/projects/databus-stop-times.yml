@@ -1,0 +1,7 @@
+title: Previsão de tempos de chegada
+description: Serviço de aprendizado de máquina para prever tempos de chegada de veículos usando algoritmos de previsão online e de busca heurística.
+# PLACEHOLDER image: substituir por uma captura ou diagrama do projeto
+image: https://picsum.photos/800/450?random=23
+url: "https://github.com/simovilab/databus-stop-times"
+tags: ["Aprendizado de máquina", "Previsão"]
+date: "2025"

@@ -1,0 +1,54 @@
+seo:
+  title: "Publicações e trabalho acadêmico"
+  description: "Publicações de pesquisa, trabalhos em congressos, relatórios e outros trabalhos acadêmicos de Fabián Abarca."
+title: "Publicações e *trabalho acadêmico*"
+description: "Um espaço para artigos, trabalhos em congressos, relatórios e outros resultados que registram as perguntas por trás do meu trabalho."
+content: |
+  ## Pesquisa para compartilhar
+
+  Uma publicação permite examinar uma ideia em detalhe, situá-la em seu contexto e convidar outras pessoas a desenvolvê-la. Esta página pretende reunir trabalhos acadêmicos e técnicos relacionados à minha pesquisa, para além de um único projeto.
+
+  As referências serão incluídas após a confirmação de títulos, autores, veículos, datas e links. Enquanto isso, conheça as [linhas de pesquisa](/pt/pesquisa) ou [entre em contato](/pt/contato) sobre um tema específico.
+links:
+  - label: Google Scholar
+    to: "#"
+    icon: i-simple-icons-googlescholar
+    color: neutral
+    variant: outline
+    target: _blank
+  - label: ORCID
+    to: "#"
+    icon: i-simple-icons-orcid
+    color: neutral
+    variant: ghost
+    target: _blank
+publications:
+  - type: report
+    title: "InfoTP: Sistemas de informação para o transporte público inteligente, um guia prático de projeto e implementação"
+    authors: "Abarca, F. et al."
+    venue: "SIMOVI, Universidade da Costa Rica. [PLACEHOLDER: confirmar autores e ano]"
+    year: 2025
+    url: "https://github.com/simovilab/reporte-sitp"
+  - type: software
+    title: "Databús: um servidor em tempo real que implementa GTFS Schedule e Realtime"
+    authors: "Abarca, F. et al."
+    venue: "Software de código aberto. [PLACEHOLDER: confirmar autores e ano]"
+    year: 2025
+    url: "https://github.com/simovilab/databus"
+  - type: journal
+    title: "[PLACEHOLDER: título do artigo]"
+    authors: "Abarca, F., [PLACEHOLDER: coautores]"
+    venue: "[PLACEHOLDER: periódico, volume, páginas]"
+    year: 2024
+    url: "#"
+  - type: conference
+    title: "[PLACEHOLDER: título do trabalho]"
+    authors: "Abarca, F., [PLACEHOLDER: coautores]"
+    venue: "[PLACEHOLDER: anais do congresso]"
+    year: 2024
+    url: "#"
+  - type: thesis
+    title: "[PLACEHOLDER: título da tese orientada ou escrita]"
+    authors: "[PLACEHOLDER: estudante / orientador]"
+    venue: "[PLACEHOLDER: universidade]"
+    year: 2023

@@ -1,0 +1,7 @@
+title: Databús
+description: Servidor em tempo real que implementa as especificações GTFS Schedule e Realtime para a gestão de dados de transporte, com ferramentas de administração, edição, simulação e telemetria móvel.
+# PLACEHOLDER image: substituir por uma captura ou diagrama do projeto
+image: https://picsum.photos/800/450?random=22
+url: "https://github.com/simovilab/databus"
+tags: ["GTFS", "Tempo real", "Telemetria"]
+date: "2025"

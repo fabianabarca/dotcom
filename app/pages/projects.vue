@@ -1,6 +1,8 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('projects-page', () => {
-  return queryCollection('pages').path('/projects').first()
+const { locale, t } = useI18n()
+
+const { data: page } = await useAsyncData(`projects-page-${locale.value}`, () => {
+  return queryCollection(localeCollection('pages', locale.value)).path(`/${locale.value}/projects`).first()
 })
 if (!page.value) {
   throw createError({
@@ -10,98 +12,60 @@ if (!page.value) {
   })
 }
 
-const { data: projects } = await useAsyncData('projects', () => {
-  return queryCollection('projects').all()
+const { data: projects } = await useAsyncData(`projects-${locale.value}`, () => {
+  return queryCollection(localeCollection('projects', locale.value)).order('date', 'DESC').all()
 })
 
 const { global } = useAppConfig()
 
 useSeoMeta({
-  title: page.value?.seo?.title || page.value?.title,
-  ogTitle: page.value?.seo?.title || page.value?.title,
+  title: page.value?.seo?.title || plainHeadline(page.value?.title),
+  ogTitle: page.value?.seo?.title || plainHeadline(page.value?.title),
   description: page.value?.seo?.description || page.value?.description,
   ogDescription: page.value?.seo?.description || page.value?.description
 })
 </script>
 
 <template>
-  <UPage v-if="page">
-    <UPageHero
+  <div v-if="page">
+    <PageHeader
+      name="projects"
       :title="page.title"
       :description="page.description"
-      :links="page.links"
-      :ui="{
-        title: '!mx-0 text-left',
-        description: '!mx-0 text-left',
-        links: 'justify-start'
-      }"
     >
-      <template #links>
-        <div
-          v-if="page.links"
-          class="flex items-center gap-2"
-        >
-          <UButton
-            :label="page.links[0]?.label"
-            :to="global.meetingLink"
-            v-bind="page.links[0]"
-          />
-          <UButton
-            :to="`mailto:${global.email}`"
-            v-bind="page.links[1]"
+      <UButton
+        v-if="page.links?.[1]"
+        v-bind="page.links[1]"
+        :to="`mailto:${global.email}`"
+        color="neutral"
+        size="lg"
+        trailing-icon="i-lucide-arrow-up-right"
+      />
+    </PageHeader>
+
+    <UContainer class="pt-14 md:pt-20">
+      <EditorialProse
+        v-if="page.content"
+        :value="page.content"
+      />
+
+      <section
+        v-if="projects?.length"
+        class="mt-(--space-section)"
+      >
+        <h2 class="text-title text-highlighted">
+          {{ t('projects.other') }}
+        </h2>
+        <div class="mt-8 border-t border-inverted md:mt-10">
+          <ProjectEntry
+            v-for="(project, index) in projects"
+            :key="project.id"
+            :project="project"
+            :index="index"
+            heading="h3"
           />
         </div>
-      </template>
-    </UPageHero>
-    <UPageSection
-      :ui="{
-        container: '!pt-0'
-      }"
-    >
-      <Motion
-        v-for="(project, index) in projects"
-        :key="project.title"
-        :initial="{ opacity: 0, transform: 'translateY(10px)' }"
-        :while-in-view="{ opacity: 1, transform: 'translateY(0)' }"
-        :transition="{ delay: 0.2 * index }"
-        :in-view-options="{ once: true }"
-      >
-        <UPageCard
-          :title="project.title"
-          :description="project.description"
-          :to="project.url"
-          orientation="horizontal"
-          variant="naked"
-          :reverse="index % 2 === 1"
-          class="group"
-          :ui="{
-            wrapper: 'max-sm:order-last'
-          }"
-        >
-          <template #leading>
-            <span class="text-sm text-muted">
-              {{ new Date(project.date).getFullYear() }}
-            </span>
-          </template>
-          <template #footer>
-            <ULink
-              :to="project.url"
-              class="text-sm text-primary flex items-center"
-            >
-              View Project
-              <UIcon
-                name="i-lucide-arrow-right"
-                class="size-4 text-primary transition-all opacity-0 group-hover:translate-x-1 group-hover:opacity-100"
-              />
-            </ULink>
-          </template>
-          <img
-            :src="project.image"
-            :alt="project.title"
-            class="object-cover w-full h-48 rounded-lg"
-          >
-        </UPageCard>
-      </Motion>
-    </UPageSection>
-  </UPage>
+      </section>
+    </UContainer>
+  </div>
 </template>

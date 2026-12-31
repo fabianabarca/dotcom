@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "Início",
+    "research": "Pesquisa",
+    "projects": "Projetos",
+    "publications": "Publicações",
+    "teaching": "Docência",
+    "blog": "Ideias e notas",
+    "talks": "Palestras",
+    "about": "Sobre",
+    "contact": "Contato",
+    "more": "Mais"
+  },
+  "language": "Idioma",
+  "theme": {
+    "switch": "Mudar para o modo {mode}"
+  },
+  "hero": {
+    "contact": "Entre em contato",
+    "available": "Aberto a colaborações",
+    "unavailable": "Indisponível no momento",
+    "contents": "Conteúdo",
+    "figure": "Fig. 01 — Monograma FA: uma forma, girada 45°",
+    "portrait": "Fig. 01 — {name}"
+  },
+  "projects": {
+    "featured": "Projetos em destaque",
+    "viewAll": "Ver todos os projetos",
+    "other": "Outros projetos",
+    "status": {
+      "in-progress": "Em desenvolvimento",
+      "exploratory": "Exploratório",
+      "completed": "Concluído",
+      "unknown": "Situação a confirmar"
+    },
+    "view": "Ver projeto"
+  },
+  "content": {
+    "publicationsEmpty": "Ainda não há publicações verificadas na lista.",
+    "coursesEmpty": "Os detalhes das disciplinas aguardam confirmação.",
+    "notesEmpty": "Ainda não há notas publicadas.",
+    "talksEmpty": "Ainda não há eventos verificados na lista."
+  },
+  "blog": {
+    "back": "Ideias e notas",
+    "readArticle": "Ler artigo",
+    "minRead": "{n} min de leitura",
+    "copyLink": "Copiar link",
+    "linkCopied": "Link do artigo copiado para a área de transferência",
+    "by": "Por {name}"
+  },
+  "talks": {
+    "conference": "Conferências",
+    "talk": "Palestras ao vivo",
+    "podcast": "Podcasts",
+    "watch": "Assistir",
+    "listen": "Ouvir"
+  },
+  "publicationTypes": {
+    "journal": "Artigo de periódico",
+    "conference": "Artigo de congresso",
+    "report": "Relatório",
+    "thesis": "Tese",
+    "software": "Dados e software"
+  },
+  "error": {
+    "title": "Página não encontrada",
+    "description": "Desculpe, não foi possível encontrar esta página."
+  },
+  "footer": {
+    "credits": "© {year} Fabián Abarca Calderón",
+    "cta": {
+      "label": "Contato",
+      "title": "Vamos *conversar*",
+      "more": "Formas de colaborar"
+    },
+    "index": "Índice",
+    "elsewhere": "Em outros lugares",
+    "colophon": {
+      "title": "Colofão",
+      "text": "Composto em Schibsted Grotesk, Instrument Serif e Inconsolata. Construído com Nuxt."
+    },
+    "top": "Voltar ao topo"
+  },
+  "skip": "Ir para o conteúdo",
+  "site": {
+    "kind": "Site pessoal e caderno",
+    "disciplines": "Engenharia — Pesquisa — Docência"
+  },
+  "home": {
+    "labels": {
+      "work": "Foco",
+      "projects": "Trabalhos selecionados",
+      "notes": "Escrita",
+      "about": "Perfil",
+      "questions": "Perguntas"
+    },
+    "aboutLink": "Mais sobre mim",
+    "notesLink": "Todas as ideias e notas",
+    "figure": "Fig. 02 — Um sistema com realimentação"
+  },
+  "teaching": {
+    "courses": "Disciplinas"
+  },
+  "breadcrumb": "Trilha de navegação"
+}

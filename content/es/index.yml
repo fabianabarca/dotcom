@@ -1,0 +1,109 @@
+seo:
+  title: "Ingeniería, investigación y sistemas inteligentes"
+  description: "Fabián Abarca es ingeniero electricista y profesor de la UCR. Investiga movilidad, sistemas de información y tecnología de interés público."
+title: "Comprender sistemas. *Construir lo que sigue.*"
+description: "Soy Fabián Abarca, ingeniero electricista y profesor de la Universidad de Costa Rica. Exploro cómo la investigación, el software y los datos pueden convertirse en sistemas útiles para nuestra forma de movernos y vivir."
+hero:
+  links:
+    - label: "Conozca mi investigación"
+      to: /investigacion
+      color: "neutral"
+  images:
+    # PLACEHOLDER: reemplazar con fotos de SIMOVI, trabajo de campo, charlas, etc.
+    - src: https://picsum.photos/468/468?random=1
+      alt: "PLACEHOLDER: foto de SIMOVI 1"
+    - src: https://picsum.photos/468/468?random=2
+      alt: "PLACEHOLDER: foto de SIMOVI 2"
+    - src: https://picsum.photos/468/468?random=3
+      alt: "PLACEHOLDER: foto de SIMOVI 3"
+    - src: https://picsum.photos/468/468?random=4
+      alt: "PLACEHOLDER: foto de SIMOVI 4"
+    - src: https://picsum.photos/468/468?random=5
+      alt: "PLACEHOLDER: foto de SIMOVI 5"
+    - src: https://picsum.photos/468/468?random=6
+      alt: "PLACEHOLDER: foto de SIMOVI 6"
+    - src: https://picsum.photos/468/468?random=7
+      alt: "PLACEHOLDER: foto de SIMOVI 7"
+    - src: https://picsum.photos/468/468?random=8
+      alt: "PLACEHOLDER: foto de SIMOVI 8"
+about:
+  title: "Acerca de mí"
+  description: |
+    Soy profesor de la Escuela de Ingeniería Eléctrica de la Universidad de Costa Rica (UCR) y encargado del Laboratorio de Sistemas Inteligentes de Movilidad (SIMOVI).
+    Mi trabajo se centra en tecnologías digitales, analítica de datos y sistemas de información para el transporte público. [PLACEHOLDER: una o dos frases sobre su visión de investigación.]
+experience:
+  title: Nombramientos académicos
+  items:
+    - position: "Encargado del Laboratorio (SIMOVI) en"
+      date: "[PLACEHOLDER: año] - Actualidad"
+      company:
+        name: "SIMOVI, Universidad de Costa Rica"
+        logo: "i-lucide-bus"
+        url: "https://eie.ucr.ac.cr/laboratorios/simovi/"
+        color: "#00A0DC"
+    - position: "Profesor en"
+      date: "[PLACEHOLDER: año] - Actualidad"
+      company:
+        name: "Escuela de Ingeniería Eléctrica, UCR"
+        logo: "i-lucide-graduation-cap"
+        url: "https://eie.ucr.ac.cr"
+        color: "#00A0DC"
+    - position: "[PLACEHOLDER: puesto anterior] en"
+      date: "[PLACEHOLDER: años]"
+      company:
+        name: "[PLACEHOLDER: institución]"
+        logo: "i-lucide-building-2"
+        url: "#"
+        color: "#8B8B8B"
+lab:
+  title: "En qué trabajo"
+  description: "Mi trabajo conecta investigación e ingeniería. En SIMOVI, el laboratorio que dirijo en la UCR, el transporte público es un espacio importante para llevar esas conexiones a la práctica."
+  links:
+    - label: "Sitio del laboratorio"
+      to: "https://eie.ucr.ac.cr/laboratorios/simovi/"
+      target: "_blank"
+      icon: "i-lucide-external-link"
+      color: "neutral"
+      variant: "outline"
+    - label: "Organización en GitHub"
+      to: "https://github.com/simovilab"
+      target: "_blank"
+      icon: "i-simple-icons-github"
+      color: "neutral"
+      variant: "ghost"
+  areas:
+    - title: "Investigación y movilidad"
+      description: "Estudio de cómo los datos, la información y la predicción pueden apoyar el transporte público."
+      icon: "i-lucide-database"
+    - title: "Arquitectura de sistemas"
+      description: "Diseño de software, flujos de datos e infraestructura coherentes para problemas complejos."
+      icon: "i-lucide-smartphone"
+    - title: "Estándares e infraestructura pública"
+      description: "Exploración de interoperabilidad y tecnología al servicio de instituciones y comunidades."
+      icon: "i-lucide-radar"
+    - title: "Docencia e ideas"
+      description: "Preguntas, métodos y aprendizajes compartidos desde la ingeniería y la investigación."
+      icon: "i-lucide-bike"
+blog:
+  title: "Ideas y notas"
+  description: "Exploraciones sobre tecnología, movilidad, ingeniería y el mundo que las rodea."
+faq:
+  title: Estudiantes y colaboradores
+  description: Respuestas a preguntas comunes sobre unirse o trabajar con SIMOVI.
+  categories:
+    - title: Estudiantes
+      questions:
+        - label: ¿Cómo puedo unirme a SIMOVI como estudiante?
+          content: |
+            [PLACEHOLDER: describir el proceso para estudiantes de grado y posgrado, la formación requerida y cómo aplicar.]
+        - label: ¿Dirigen tesis y trabajos finales de graduación?
+          content: |
+            [PLACEHOLDER: describir los temas de dirección de tesis, los requisitos y la disponibilidad actual.]
+    - title: Colaboración
+      questions:
+        - label: ¿Colaboran con agencias de transporte y empresas?
+          content: |
+            [PLACEHOLDER: describir las modalidades de colaboración, por ejemplo convenios de investigación, consultoría o pilotos.]
+        - label: ¿Cómo puedo contactarlo?
+          content: |
+            Escriba a [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).

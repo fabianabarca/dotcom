@@ -1,0 +1,7 @@
+title: Bikenv
+description: Topographic and topological analysis of a region's road network to study the environmental variables that influence bicycle use.
+# PLACEHOLDER image: replace with a project screenshot or diagram
+image: https://picsum.photos/800/450?random=25
+url: "https://github.com/simovilab/bikenv"
+tags: ["Active mobility", "GIS", "Data analysis"]
+date: "2024"
