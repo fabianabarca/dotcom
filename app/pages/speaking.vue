@@ -20,110 +20,91 @@ if (!page.value) {
 }
 
 useSeoMeta({
-  title: page.value?.seo?.title || page.value?.title,
-  ogTitle: page.value?.seo?.title || page.value?.title,
+  title: page.value?.seo?.title || plainHeadline(page.value?.title),
+  ogTitle: page.value?.seo?.title || plainHeadline(page.value?.title),
   description: page.value?.seo?.description || page.value?.description,
   ogDescription: page.value?.seo?.description || page.value?.description
 })
 
 const { global } = useAppConfig()
 
-const groupedEvents = computed((): Record<Event['category'], Event[]> => {
-  const events = page.value?.events || []
+const groupedEvents = computed(() => {
   const grouped: Record<Event['category'], Event[]> = {
     conference: [],
     talk: [],
     podcast: []
   }
-  for (const event of events) {
+  for (const event of page.value?.events || []) {
+    if (hasPlaceholder(event.title, event.location)) continue
     if (grouped[event.category]) grouped[event.category].push(event)
   }
-  return grouped
+  return Object.entries(grouped).filter(([, events]) => events.length) as [Event['category'], Event[]][]
 })
 
 function formatDate(dateString: string): string {
-  return new Date(dateString).toLocaleDateString(locale.value, { year: 'numeric', month: 'long' })
+  return new Date(dateString).toLocaleDateString(locale.value, { year: 'numeric', month: 'long', timeZone: 'UTC' })
 }
 </script>
 
 <template>
-  <UPage v-if="page">
-    <UPageHero
+  <div v-if="page">
+    <PageHeader
+      name="speaking"
       :title="page.title"
       :description="page.description"
-      :ui="{
-        title: '!mx-0 text-left',
-        description: '!mx-0 text-left',
-        links: 'justify-start'
-      }"
     >
-      <template #links>
+      <template
+        v-if="page.links?.length"
+        #default
+      >
         <UButton
-          v-if="page.links"
-          :to="`mailto:${global.email}`"
           v-bind="page.links[0]"
+          :to="`mailto:${global.email}`"
+          color="neutral"
+          size="lg"
+          trailing-icon="i-lucide-arrow-up-right"
         />
       </template>
-    </UPageHero>
-    <UPageSection
-      :ui="{
-        container: '!pt-0'
-      }"
-    >
-      <div
-        v-for="(eventsInCategory, category) in groupedEvents"
-        :key="category"
-        class="grid grid-cols-1 lg:grid-cols-3 lg:gap-8 mb-16 last:mb-0"
-      >
-        <div class="lg:col-span-1 mb-4 lg:mb-0">
-          <h2
-            class="lg:sticky lg:top-16 text-xl font-semibold tracking-tight text-highlighted"
-          >
-            {{ t(`talks.${category}`) }}
-          </h2>
-        </div>
+    </PageHeader>
 
-        <div class="lg:col-span-2 space-y-8">
-          <div
-            v-for="(event, index) in eventsInCategory"
+    <UContainer class="pt-14 md:pt-20">
+      <EditorialProse
+        v-if="page.content"
+        :value="page.content"
+      />
+
+      <div class="mt-14 space-y-14 md:mt-20">
+        <div
+          v-if="!groupedEvents.length"
+          class="grid-editorial"
+        >
+          <EmptyNote
+            :text="t('content.talksEmpty')"
+            class="col-span-4 md:col-span-7 md:col-start-6"
+          />
+        </div>
+        <LedgerGroup
+          v-for="[category, events] in groupedEvents"
+          :key="category"
+          :title="t(`talks.${category}`)"
+        >
+          <LedgerEntry
+            v-for="(event, index) in events"
             :key="`${category}-${index}`"
-            class="group relative pl-6 border-l border-default"
+            :title="event.title"
+            :meta="[event.location, event.date && formatDate(event.date)].filter(Boolean).join(' · ')"
           >
-            <NuxtLink
-              v-if="event.url"
+            <ArrowLink
+              v-if="event.url && event.url !== '#'"
               :to="event.url"
-              class="absolute inset-0"
-            />
-            <div class="mb-1 text-sm font-medium text-muted">
-              <span>{{ event.location }}</span>
-              <span
-                v-if="event.location && event.date"
-                class="mx-1"
-              >·</span>
-              <span v-if="event.date">{{ formatDate(event.date) }}</span>
-            </div>
-
-            <h3 class="text-lg font-semibold text-highlighted">
-              {{ event.title }}
-            </h3>
-
-            <UButton
-              v-if="event.url"
+              :label="category === 'podcast' ? t('talks.listen') : t('talks.watch')"
               target="_blank"
-              :label="event.category === 'podcast' ? t('talks.listen') : t('talks.watch')"
-              variant="link"
-              class="p-0 pt-2 gap-0"
-            >
-              <template #trailing>
-                <UIcon
-                  name="i-lucide-arrow-right"
-                  class="size-4 transition-all opacity-0 group-hover:translate-x-1 group-hover:opacity-100"
-                />
-              </template>
-            </UButton>
-          </div>
-        </div>
+              icon="i-lucide-arrow-up-right"
+              class="text-sm"
+            />
+          </LedgerEntry>
+        </LedgerGroup>
       </div>
-    </UPageSection>
-  </UPage>
+    </UContainer>
+  </div>
 </template>

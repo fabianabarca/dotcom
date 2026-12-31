@@ -1,5 +1,14 @@
-title: Charlas y divulgación
-description: Presentaciones en congresos, charlas invitadas y pódcast sobre sistemas inteligentes de movilidad y datos abiertos de transporte.
+seo:
+  title: "Charlas y conversaciones"
+  description: "Charlas y conversaciones con Fabián Abarca sobre ingeniería, movilidad, investigación y sistemas de información."
+title: "Charlas y *conversaciones*"
+description: "Compartir preguntas e ideas es parte de cómo aprendo, trabajo y conecto disciplinas."
+content: |
+  ## Ideas en conversación
+
+  Me interesa participar en conversaciones sobre movilidad, sistemas de información, ingeniería y el trabajo de llevar la investigación a la práctica. Aquí se podrá incorporar una lista verificada de eventos y grabaciones cuando estén disponibles sus detalles.
+
+  Para una invitación o para conversar sobre un tema, puede [escribirme](/contacto).
 links:
   - label: Invíteme a hablar
     size: md

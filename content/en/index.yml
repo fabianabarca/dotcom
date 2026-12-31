@@ -1,11 +1,11 @@
 seo:
-  title: "Researcher in Intelligent Mobility Systems"
-  description: "Academic website of Fabián Abarca Calderón, professor at the School of Electrical Engineering of the University of Costa Rica and head of the Intelligent Mobility Systems Laboratory (SIMOVI)."
-title: "Hi, I'm Fabián Abarca"
-description: "Professor and researcher at the University of Costa Rica. I lead SIMOVI, the Intelligent Mobility Systems Laboratory, where we build open, standards-based information systems for public transportation."
+  title: "Engineering, Research, and Intelligent Systems"
+  description: "Fabián Abarca is an electrical engineer and UCR professor exploring mobility, information systems, and public-purpose technology."
+title: "Understanding systems. *Building what comes next.*"
+description: "I'm Fabián Abarca, an electrical engineer and professor at the University of Costa Rica. I explore how research, software, and data can become useful systems for the way we move and live."
 hero:
   links:
-    - label: "Explore SIMOVI research"
+    - label: "Explore my research"
       to: /en/research
       color: "neutral"
   images:
@@ -56,8 +56,8 @@ experience:
         url: "#"
         color: "#8B8B8B"
 lab:
-  title: "SIMOVI Laboratory"
-  description: "The Intelligent Mobility Systems Laboratory (SIMOVI) is a research lab of the School of Electrical Engineering at the University of Costa Rica. We create open, standards-based solutions that improve transit accessibility and operational efficiency."
+  title: "What I work on"
+  description: "My work connects research and engineering. At SIMOVI, the laboratory I lead at UCR, public transportation is one important setting for putting those connections into practice."
   links:
     - label: "Lab website"
       to: "https://eie.ucr.ac.cr/laboratorios/simovi/"
@@ -72,21 +72,21 @@ lab:
       color: "neutral"
       variant: "ghost"
   areas:
-    - title: "Transit data standards"
-      description: "GTFS Schedule and GTFS Realtime tooling, validation, and ontologies for transit information systems."
+    - title: "Research and mobility"
+      description: "Studying how data, information, and prediction can support public transportation."
       icon: "i-lucide-database"
-    - title: "Passenger information"
-      description: "Web, mobile and digital signage platforms that deliver real-time information to riders."
+    - title: "Systems architecture"
+      description: "Designing coherent software, data flows, and infrastructure for complex problems."
       icon: "i-lucide-smartphone"
-    - title: "Vehicle telemetry & prediction"
-      description: "Real-time vehicle tracking, simulation and machine-learning arrival time forecasting."
+    - title: "Open standards and public infrastructure"
+      description: "Exploring interoperability and technology that can serve institutions and communities."
       icon: "i-lucide-radar"
-    - title: "Active mobility & environment"
-      description: "Topographic and topological analysis of road networks and the variables that influence cycling."
+    - title: "Teaching and ideas"
+      description: "Sharing questions, methods, and lessons from engineering and research."
       icon: "i-lucide-bike"
 blog:
-  title: "Latest Posts"
-  description: "Notes on research, teaching and open transit data."
+  title: "Ideas and notes"
+  description: "Explorations in technology, mobility, engineering, and the world around them."
 faq:
   title: Prospective students & collaborators
   description: Answers to common questions about joining or working with SIMOVI.
@@ -106,4 +106,4 @@ faq:
             [PLACEHOLDER: describe collaboration modalities, e.g., research agreements, consulting, pilot deployments.]
         - label: How can I get in touch?
           content: |
-            Send an email to [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr). [PLACEHOLDER: add office location and office hours.]
+            Send an email to [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).

@@ -2,29 +2,52 @@
   "nav": {
     "home": "Inicio",
     "research": "Investigación",
+    "projects": "Proyectos",
     "publications": "Publicaciones",
     "teaching": "Docencia",
-    "blog": "Blog",
+    "blog": "Ideas y notas",
     "talks": "Charlas",
-    "about": "Acerca de"
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "more": "Más"
   },
   "language": "Idioma",
   "theme": {
     "switch": "Cambiar a modo {mode}"
   },
   "hero": {
+    "contact": "Contactar",
     "available": "Abierto a colaboraciones",
-    "unavailable": "No disponible por el momento"
+    "unavailable": "No disponible por el momento",
+    "contents": "Contenido",
+    "figure": "Fig. 01 — Monograma FA: una forma, girada 45°",
+    "portrait": "Fig. 01 — {name}"
   },
   "projects": {
+    "featured": "Proyectos destacados",
+    "viewAll": "Ver todos los proyectos",
+    "other": "Otros proyectos",
+    "status": {
+      "in-progress": "En desarrollo",
+      "exploratory": "Exploratorio",
+      "completed": "Finalizado",
+      "unknown": "Estado por confirmar"
+    },
     "view": "Ver proyecto"
   },
+  "content": {
+    "publicationsEmpty": "Aún no hay publicaciones verificadas en la lista.",
+    "coursesEmpty": "Los detalles de los cursos están pendientes de confirmación.",
+    "notesEmpty": "Todavía no hay notas publicadas.",
+    "talksEmpty": "Aún no hay eventos verificados en la lista."
+  },
   "blog": {
-    "back": "Blog",
+    "back": "Ideas y notas",
     "readArticle": "Leer artículo",
     "minRead": "{n} min de lectura",
     "copyLink": "Copiar enlace",
-    "linkCopied": "Enlace del artículo copiado al portapapeles"
+    "linkCopied": "Enlace del artículo copiado al portapapeles",
+    "by": "Por {name}"
   },
   "talks": {
     "conference": "Conferencias",
@@ -45,6 +68,39 @@
     "description": "Lo sentimos, no pudimos encontrar esta página."
   },
   "footer": {
-    "credits": "© {year} Fabián Abarca · SIMOVI, Universidad de Costa Rica"
-  }
+    "credits": "© {year} Fabián Abarca Calderón",
+    "cta": {
+      "label": "Contacto",
+      "title": "*Conversemos*",
+      "more": "Formas de colaborar"
+    },
+    "index": "Índice",
+    "elsewhere": "En otros lugares",
+    "colophon": {
+      "title": "Colofón",
+      "text": "Compuesto en Schibsted Grotesk, Instrument Serif e Inconsolata. Construido con Nuxt."
+    },
+    "top": "Volver arriba"
+  },
+  "skip": "Saltar al contenido",
+  "site": {
+    "kind": "Sitio personal y cuaderno",
+    "disciplines": "Ingeniería — Investigación — Docencia"
+  },
+  "home": {
+    "labels": {
+      "work": "Enfoque",
+      "projects": "Trabajo seleccionado",
+      "notes": "Escritura",
+      "about": "Perfil",
+      "questions": "Preguntas"
+    },
+    "aboutLink": "Más sobre mí",
+    "notesLink": "Todas las ideas y notas",
+    "figure": "Fig. 02 — Un sistema con realimentación"
+  },
+  "teaching": {
+    "courses": "Cursos"
+  },
+  "breadcrumb": "Ruta de navegación"
 }

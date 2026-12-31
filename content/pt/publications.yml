@@ -1,5 +1,14 @@
-title: Publicações
-description: Artigos revisados por pares, trabalhos de congresso, relatórios e software produzidos com o SIMOVI.
+seo:
+  title: "Publicações e trabalho acadêmico"
+  description: "Publicações de pesquisa, trabalhos em congressos, relatórios e outros trabalhos acadêmicos de Fabián Abarca."
+title: "Publicações e *trabalho acadêmico*"
+description: "Um espaço para artigos, trabalhos em congressos, relatórios e outros resultados que registram as perguntas por trás do meu trabalho."
+content: |
+  ## Pesquisa para compartilhar
+
+  Uma publicação permite examinar uma ideia em detalhe, situá-la em seu contexto e convidar outras pessoas a desenvolvê-la. Esta página pretende reunir trabalhos acadêmicos e técnicos relacionados à minha pesquisa, para além de um único projeto.
+
+  As referências serão incluídas após a confirmação de títulos, autores, veículos, datas e links. Enquanto isso, conheça as [linhas de pesquisa](/pt/pesquisa) ou [entre em contato](/pt/contato) sobre um tema específico.
 links:
   - label: Google Scholar
     to: "#"

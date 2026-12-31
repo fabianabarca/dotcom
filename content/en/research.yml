@@ -1,0 +1,29 @@
+seo:
+  title: "Research in Mobility and Information Systems"
+  description: "Explore Fabián Abarca's research on public transportation data, real-time information, prediction, and interoperable systems."
+title: "Researching the systems *behind mobility*"
+description: "My research asks how information systems can make public transportation more understandable, interoperable, and responsive to the people who depend on it."
+links:
+  - label: "Explore the projects"
+    to: /en/projects
+    color: neutral
+content: |
+  ## From moving vehicles to useful information
+
+  A public transportation system generates information across vehicles, infrastructure, operators, and passenger interfaces. Making that information useful requires more than collecting data: it requires shared models, dependable communication, and an understanding of the decisions people need to make.
+
+  My doctoral research explores the design of public transportation information systems, including the technologies, communication channels, standardized data structures, and analytical methods that connect these pieces.
+
+  ## Real-time information and prediction
+
+  I am interested in how a system can turn observations into timely, understandable information for passengers and operators. One research direction is arrival-time prediction using time-series analysis, machine learning, and adaptive approaches that can respond as operating conditions change. Concept drift and online learning are part of that inquiry.
+
+  ## Interoperability and meaning
+
+  Standards such as GTFS and GTFS Realtime provide a common language for transportation data. I also explore semantic technologies and ontologies as ways to express relationships and support integration across systems that were not designed together.
+
+  ## Architecture as a research question
+
+  An information system is also an engineering system: its interfaces, data flows, infrastructure, and failure modes shape what it can do. I approach research through both analysis and the design of practical architectures, connecting questions about data and prediction with the constraints of implementation.
+
+  Explore the [projects](/en/projects), or [get in touch](/en/contact) to discuss a research question or collaboration.

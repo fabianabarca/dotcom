@@ -1,0 +1,29 @@
+seo:
+  title: "Investigación en movilidad y sistemas de información"
+  description: "Investigación de Fabián Abarca sobre datos de transporte público, información en tiempo real, predicción e interoperabilidad."
+title: "Investigar los sistemas *detrás de la movilidad*"
+description: "Mi investigación explora cómo los sistemas de información pueden hacer el transporte público más comprensible, interoperable y sensible a las necesidades de sus usuarios."
+links:
+  - label: "Explorar los proyectos"
+    to: /proyectos
+    color: neutral
+content: |
+  ## De los vehículos en movimiento a la información útil
+
+  El transporte público genera información en vehículos, infraestructura, operadores e interfaces para las personas pasajeras. Para que esa información sea útil no basta con recopilar datos: también hacen falta modelos compartidos, comunicación confiable y comprensión de las decisiones que las personas necesitan tomar.
+
+  Mi investigación doctoral aborda el diseño de sistemas de información para el transporte público: las tecnologías, los canales de comunicación, las estructuras de datos estandarizadas y los métodos de análisis que conectan sus partes.
+
+  ## Información en tiempo real y predicción
+
+  Me interesa cómo transformar observaciones en información oportuna y comprensible para pasajeros y operadores. Una línea de investigación es la predicción de tiempos de llegada mediante análisis de series temporales, aprendizaje automático y enfoques adaptativos que respondan a cambios en la operación. La deriva de conceptos y el aprendizaje en línea forman parte de esa exploración.
+
+  ## Interoperabilidad y significado
+
+  Estándares como GTFS y GTFS Realtime ofrecen un lenguaje común para los datos de transporte. También exploro tecnologías semánticas y ontologías para expresar relaciones y facilitar la integración entre sistemas que no fueron diseñados en conjunto.
+
+  ## La arquitectura como pregunta de investigación
+
+  Un sistema de información también es un sistema de ingeniería: sus interfaces, flujos de datos, infraestructura y modos de falla determinan lo que puede hacer. Combino el análisis con el diseño de arquitecturas prácticas, conectando las preguntas sobre datos y predicción con las condiciones de implementación.
+
+  Conozca los [proyectos](/proyectos) o [escríbame](/contacto) para conversar sobre investigación y colaboración.

@@ -1,5 +1,20 @@
-title: Teaching
-description: Courses taught and student supervision at the University of Costa Rica.
+seo:
+  title: "Teaching and Engineering Education"
+  description: "Fabián Abarca's approach to teaching engineering, systems thinking, and learning through design."
+title: "Teaching engineering *as a way of thinking*"
+description: "Engineering education is an opportunity to ask better questions, work with others, and understand the consequences of design choices."
+content: |
+  ## Learning by designing
+
+  I teach at the School of Electrical Engineering at the University of Costa Rica. I am interested in helping students connect concepts with the open-ended work of defining a problem, considering alternatives, building, and revising.
+
+  ## Systems, collaboration, and clarity
+
+  Technical decisions rarely stand alone. I value an approach to engineering education that considers interfaces, constraints, people, and the wider system, as well as the importance of communicating and collaborating clearly.
+
+  ## Questions from students
+
+  Course and supervision details depend on the activity and current availability. If you are a student interested in my work, [get in touch](/en/contact) with some context about your interests.
 links:
   - label: Supervision inquiries
     icon: i-lucide-mail

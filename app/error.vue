@@ -26,14 +26,21 @@ const navLinks = useNavLinks()
 </script>
 
 <template>
-  <div>
+  <div class="flex min-h-screen flex-col">
     <AppHeader :links="navLinks" />
 
     <UMain>
       <UContainer>
-        <UPage>
-          <UError :error="error" />
-        </UPage>
+        <UError
+          :error="error"
+          :ui="{
+            root: 'items-start text-left',
+            statusCode: 'annotation text-primary',
+            statusMessage: 'mt-6 text-headline',
+            message: 'mt-6 text-deck text-toned',
+            links: 'justify-start'
+          }"
+        />
       </UContainer>
     </UMain>
 

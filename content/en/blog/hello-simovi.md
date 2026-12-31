@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "[PLACEHOLDER] Hello from SIMOVI"
 description: "[PLACEHOLDER: short summary of the post.]"
 date: 2025-01-01

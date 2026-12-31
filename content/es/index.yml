@@ -1,11 +1,11 @@
 seo:
-  title: "Investigador en Sistemas Inteligentes de Movilidad"
-  description: "Sitio académico de Fabián Abarca Calderón, profesor de la Escuela de Ingeniería Eléctrica de la Universidad de Costa Rica y encargado del Laboratorio de Sistemas Inteligentes de Movilidad (SIMOVI)."
-title: "Hola, soy Fabián Abarca"
-description: "Profesor e investigador en la Universidad de Costa Rica. Dirijo SIMOVI, el Laboratorio de Sistemas Inteligentes de Movilidad, donde construimos sistemas de información abiertos y basados en estándares para el transporte público."
+  title: "Ingeniería, investigación y sistemas inteligentes"
+  description: "Fabián Abarca es ingeniero electricista y profesor de la UCR. Investiga movilidad, sistemas de información y tecnología de interés público."
+title: "Comprender sistemas. *Construir lo que sigue.*"
+description: "Soy Fabián Abarca, ingeniero electricista y profesor de la Universidad de Costa Rica. Exploro cómo la investigación, el software y los datos pueden convertirse en sistemas útiles para nuestra forma de movernos y vivir."
 hero:
   links:
-    - label: "Explorar la investigación de SIMOVI"
+    - label: "Conozca mi investigación"
       to: /investigacion
       color: "neutral"
   images:
@@ -56,8 +56,8 @@ experience:
         url: "#"
         color: "#8B8B8B"
 lab:
-  title: "Laboratorio SIMOVI"
-  description: "El Laboratorio de Sistemas Inteligentes de Movilidad (SIMOVI) es un laboratorio de investigación de la Escuela de Ingeniería Eléctrica de la Universidad de Costa Rica. Creamos soluciones abiertas y basadas en estándares que mejoran la accesibilidad y la eficiencia operativa del transporte público."
+  title: "En qué trabajo"
+  description: "Mi trabajo conecta investigación e ingeniería. En SIMOVI, el laboratorio que dirijo en la UCR, el transporte público es un espacio importante para llevar esas conexiones a la práctica."
   links:
     - label: "Sitio del laboratorio"
       to: "https://eie.ucr.ac.cr/laboratorios/simovi/"
@@ -72,21 +72,21 @@ lab:
       color: "neutral"
       variant: "ghost"
   areas:
-    - title: "Estándares de datos de transporte"
-      description: "Herramientas, validación y ontologías para GTFS Schedule y GTFS Realtime en sistemas de información de transporte."
+    - title: "Investigación y movilidad"
+      description: "Estudio de cómo los datos, la información y la predicción pueden apoyar el transporte público."
       icon: "i-lucide-database"
-    - title: "Información al pasajero"
-      description: "Plataformas web, móviles y de señalización digital que entregan información en tiempo real a las personas usuarias."
+    - title: "Arquitectura de sistemas"
+      description: "Diseño de software, flujos de datos e infraestructura coherentes para problemas complejos."
       icon: "i-lucide-smartphone"
-    - title: "Telemetría y predicción de vehículos"
-      description: "Seguimiento de vehículos en tiempo real, simulación y pronóstico de tiempos de llegada con aprendizaje automático."
+    - title: "Estándares e infraestructura pública"
+      description: "Exploración de interoperabilidad y tecnología al servicio de instituciones y comunidades."
       icon: "i-lucide-radar"
-    - title: "Movilidad activa y ambiente"
-      description: "Análisis topográfico y topológico de redes viales y de las variables que influyen en el uso de la bicicleta."
+    - title: "Docencia e ideas"
+      description: "Preguntas, métodos y aprendizajes compartidos desde la ingeniería y la investigación."
       icon: "i-lucide-bike"
 blog:
-  title: "Últimas publicaciones"
-  description: "Notas sobre investigación, docencia y datos abiertos de transporte."
+  title: "Ideas y notas"
+  description: "Exploraciones sobre tecnología, movilidad, ingeniería y el mundo que las rodea."
 faq:
   title: Estudiantes y colaboradores
   description: Respuestas a preguntas comunes sobre unirse o trabajar con SIMOVI.
@@ -106,4 +106,4 @@ faq:
             [PLACEHOLDER: describir las modalidades de colaboración, por ejemplo convenios de investigación, consultoría o pilotos.]
         - label: ¿Cómo puedo contactarlo?
           content: |
-            Escriba a [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr). [PLACEHOLDER: agregar ubicación de la oficina y horario de atención.]
+            Escriba a [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).

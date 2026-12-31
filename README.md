@@ -4,9 +4,20 @@ Personal academic website of Fabián Abarca Calderón, professor at the School o
 
 ## Sections
 
-- **Home**: introduction, academic appointments, SIMOVI overview, latest posts, FAQ
-- **Research** (`/projects`): SIMOVI projects
-- **Publications**, **Teaching**, **Talks**, **Blog**, **About**
+- **Home**: nameplate and introduction, contents index, areas of work, featured projects, published notes, profile, and completed FAQ answers
+- **Research** (`/investigacion`, `/en/research`, `/pt/pesquisa`): research themes and methods
+- **Projects** (`/proyectos`, `/en/projects`, `/pt/projetos`): initiatives and portfolio
+- **Publications**, **Teaching**, **Ideas and Notes**, **Talks**, **About**, **Contact**
+
+See the [content strategy](docs/content-strategy.md) for positioning, audiences, editorial directions, and details still requiring confirmation.
+
+## Design
+
+The visual identity is documented in the [art direction](docs/art-direction.md): palette, typography, grid, components, figures, and motion. Design tokens live in `app/assets/css/main.css` and component defaults in `app/app.config.ts`.
+
+- Wrap a phrase of a page `title` in asterisks to set it in serif italic, for example `"Ideas *and notes*"`.
+- To show a portrait in the homepage hero and on the About page, add the photograph to `public/` and set `global.portrait.src` in `app/app.config.ts`. Until then the hero shows a construction drawing of the FA monogram.
+- `global.location` in `app/app.config.ts` sets the location line shown in the hero and footer.
 
 Markdown is rendered with [Comark](https://comark.dev) (`@comark/vue`) through `app/components/AppMarkdown.vue`; `mermaid` code blocks are drawn with [Pele](https://pele.run) via `comark-pele`.
 
@@ -14,7 +25,9 @@ Markdown is rendered with [Comark](https://comark.dev) (`@comark/vue`) through `
 
 The site is trilingual with `@nuxtjs/i18n`: Spanish (default, no URL prefix), English (`/en`) and Portuguese (`/pt`). Page slugs are translated (e.g. `/investigacion`, `/en/research`, `/pt/pesquisa`); they are configured in `nuxt.config.ts` (`i18n.customRoutes`/`pages`). UI strings live in `i18n/locales/*.json`.
 
-All content lives in `content/{es,en,pt}/` (YAML and Markdown) with identical file names in each language folder,. Keep `type`/`category` enum keys (e.g. `journal`, `talk`) identical across languages. Entries marked `[PLACEHOLDER ...]` or with `picsum.photos` images are unknown details to replace. Search for them with `grep -rn PLACEHOLDER content app`.
+All content lives in `content/{es,en,pt}/` (YAML and Markdown) with identical file names in each language folder. Keep `type`/`category` enum keys (e.g. `journal`, `talk`) identical across languages. Publications, courses, talks, and FAQ answers containing `PLACEHOLDER` are hidden; placeholder images from `picsum.photos` are also hidden. The About page keeps unfinished copy in the non-rendered `draftContent` field. Replace the unknown details before publishing them. Blog posts with `draft: true` are excluded from listings, search, and direct access; remove the flag or set it to `false` when ready to publish.
+
+These visibility controls are not access controls: content collection data can still be downloaded. Do not put private information in content files.
 
 ## Editing with Nuxt Studio
 

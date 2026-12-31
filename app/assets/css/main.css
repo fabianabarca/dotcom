@@ -3,24 +3,370 @@
 
 @source "../../../content/**/*";
 
+/* -------------------------------------------------------------------------
+   Design tokens. The rationale for every value lives in docs/art-direction.md
+   ------------------------------------------------------------------------- */
 @theme static {
-  --font-sans: 'Public Sans', sans-serif;
-  --font-serif: 'Instrument Serif', serif;
+  /* Typefaces: one grotesque, one serif for italics, one mono for annotations */
+  --font-sans: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+  --font-mono: 'Inconsolata', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Cobalt: the single accent */
+  --color-cobalt-50: #f1f6ff;
+  --color-cobalt-100: #e0ebff;
+  --color-cobalt-200: #c6daff;
+  --color-cobalt-300: #9dbfff;
+  --color-cobalt-400: #6c9cff;
+  --color-cobalt-500: #366ff9;
+  --color-cobalt-600: #0e43db;
+  --color-cobalt-700: #0733b8;
+  --color-cobalt-800: #072a8b;
+  --color-cobalt-900: #0b2362;
+  --color-cobalt-950: #05143c;
+
+  /* Ink: warm neutrals, from paper white to near black */
+  --color-ink-50: #fbf9f5;
+  --color-ink-100: #f1eee6;
+  --color-ink-200: #e3dfd6;
+  --color-ink-300: #d0ccc2;
+  --color-ink-400: #a49f97;
+  --color-ink-500: #6e6a64;
+  --color-ink-600: #5a5651;
+  --color-ink-700: #413e3a;
+  --color-ink-800: #282623;
+  --color-ink-900: #181715;
+  --color-ink-950: #0e0d0b;
+
+  --color-paper: #f6f3eb;
+
+  /* Fluid type scale */
+  --text-headline: clamp(2.5rem, 6.4vw, 5.5rem);
+  --text-headline--line-height: 0.96;
+  --text-headline--letter-spacing: -0.04em;
+  --text-headline--font-weight: 700;
+
+  --text-statement: clamp(2rem, 4.5vw, 4rem);
+  --text-statement--line-height: 1.02;
+  --text-statement--letter-spacing: -0.035em;
+  --text-statement--font-weight: 600;
+
+  --text-title: clamp(1.75rem, 3vw, 2.75rem);
+  --text-title--line-height: 1.05;
+  --text-title--letter-spacing: -0.03em;
+  --text-title--font-weight: 600;
+
+  --text-deck: clamp(1.1875rem, 1.6vw, 1.5rem);
+  --text-deck--line-height: 1.4;
+  --text-deck--letter-spacing: -0.01em;
+
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.65;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 :root {
-  --ui-container: var(--container-4xl);
+  --ui-container: 84rem;
+  --ui-radius: 0rem;
+  --ui-header-height: 4rem;
 
+  --grid-gutter: 1.25rem;
+  --space-section: clamp(4rem, 9vw, 8rem);
 
-  ::selection {
-    color: #282a30;
-    background-color: #c8c8c8;
-  }
+  --ui-primary: var(--ui-color-primary-700);
+
+  /* The one full-bleed accent surface (footer invitation) */
+  --band-bg: var(--ui-color-primary-700);
+  --band-text: var(--color-paper);
+
+  --ui-bg: var(--color-paper);
+  --ui-bg-muted: var(--ui-color-neutral-100);
+  --ui-bg-elevated: var(--ui-color-neutral-50);
+  --ui-bg-accented: var(--ui-color-neutral-200);
+  --ui-bg-inverted: var(--ui-color-neutral-900);
+
+  --ui-text-dimmed: var(--ui-color-neutral-500);
+  --ui-text-muted: var(--ui-color-neutral-600);
+  --ui-text-toned: var(--ui-color-neutral-700);
+  --ui-text: var(--ui-color-neutral-800);
+  --ui-text-highlighted: var(--ui-color-neutral-900);
+  --ui-text-inverted: var(--color-paper);
+
+  --ui-border: var(--ui-color-neutral-300);
+  --ui-border-muted: var(--ui-color-neutral-200);
+  --ui-border-accented: var(--ui-color-neutral-400);
+  --ui-border-inverted: var(--ui-color-neutral-900);
 }
 
 .dark {
+  --ui-primary: var(--ui-color-primary-400);
+
+  --band-bg: var(--ui-color-primary-400);
+  --band-text: var(--ui-color-neutral-900);
+
+  --ui-bg: var(--ui-color-neutral-900);
+  --ui-bg-muted: var(--ui-color-neutral-800);
+  --ui-bg-elevated: var(--ui-color-neutral-800);
+  --ui-bg-accented: var(--ui-color-neutral-700);
+  --ui-bg-inverted: var(--color-paper);
+
+  --ui-text-dimmed: #89867e;
+  --ui-text-muted: var(--ui-color-neutral-400);
+  --ui-text-toned: var(--ui-color-neutral-300);
+  --ui-text: var(--ui-color-neutral-200);
+  --ui-text-highlighted: var(--ui-color-neutral-50);
+  --ui-text-inverted: var(--ui-color-neutral-900);
+
+  --ui-border: var(--ui-color-neutral-700);
+  --ui-border-muted: var(--ui-color-neutral-800);
+  --ui-border-accented: var(--ui-color-neutral-600);
+  --ui-border-inverted: var(--color-paper);
+}
+
+@media (width >= 64rem) {
+  :root {
+    --grid-gutter: 2rem;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-padding-top: calc(var(--ui-header-height) + 1.5rem);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-feature-settings: 'kern', 'liga', 'calt';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
   ::selection {
-    color: #ffffff;
-    background-color: #474747;
+    color: var(--ui-bg);
+    background-color: var(--ui-primary);
+  }
+
+  :where(a, button, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--ui-primary);
+    outline-offset: 3px;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Layout and typographic utilities
+   ------------------------------------------------------------------------- */
+
+/* The 12-column grid every composition sits on (4 columns on small screens) */
+@utility grid-editorial {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gutter);
+
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+@utility section-y {
+  padding-block: var(--space-section);
+}
+
+@utility section-t {
+  padding-top: var(--space-section);
+}
+
+/* Mono annotations: labels, numbering, coordinates, metadata */
+@utility annotation {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Serif italic used as a graphic counterpoint inside grotesque headlines */
+@utility serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  font-size: 1.07em;
+}
+
+/* Text link with a hairline that thickens into the accent on hover */
+@utility link-rule {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+  text-decoration-color: var(--ui-border-accented);
+  transition: color 200ms var(--ease-editorial), text-decoration-color 200ms var(--ease-editorial);
+
+  &:hover {
+    color: var(--ui-primary);
+    text-decoration-color: currentColor;
+  }
+}
+
+/* Counter-driven section numbering: 01, 02, 03 … */
+@utility numbered {
+  counter-reset: section;
+}
+
+@utility numbered-item {
+  counter-increment: section;
+
+  &::before {
+    content: counter(section, decimal-leading-zero);
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Long-form prose: side headings on a 12-column grid
+   ------------------------------------------------------------------------- */
+.prose-editorial .comark-content {
+  counter-reset: prose-section;
+}
+
+.prose-editorial .comark-content > * {
+  max-width: 42rem;
+}
+
+.prose-editorial .comark-content > h2 {
+  counter-increment: prose-section;
+  margin-top: 3.5rem;
+  margin-bottom: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ui-border-inverted);
+  max-width: none;
+}
+
+.prose-editorial .comark-content > h2:first-child {
+  margin-top: 0;
+}
+
+.prose-editorial .comark-content > h2::before {
+  content: counter(prose-section, decimal-leading-zero);
+  display: block;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--ui-primary);
+}
+
+@media (width >= 64rem) {
+  .prose-editorial .comark-content {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gutter);
+  }
+
+  /* Margins do not collapse between grid items, so spacing is set once, on top */
+  .prose-editorial .comark-content > * {
+    grid-column: 6 / span 7;
+    margin-block: 1.25rem 0;
+  }
+
+  .prose-editorial .comark-content > h2 {
+    grid-column: 1 / span 5;
+    margin-block: 3.5rem 0;
+    padding-right: 2rem;
+  }
+
+  .prose-editorial .comark-content > h2:first-child {
+    margin-top: 0;
+  }
+
+  /* Carry the section rule across the gutter and the text column */
+  .prose-editorial .comark-content > h2::after {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 100%;
+    width: var(--grid-gutter);
+    height: 1px;
+    background: var(--ui-border-inverted);
+  }
+
+  .prose-editorial .comark-content > h2 + * {
+    margin-top: 3.5rem;
+    /* Puts the first line of text on the baseline of the side heading */
+    padding-top: 3rem;
+    border-top: 1px solid var(--ui-border-inverted);
+    max-width: none;
+  }
+
+  .prose-editorial .comark-content > h2:first-child + * {
+    margin-top: 0;
+  }
+
+  .prose-editorial .comark-content > h2 + p {
+    padding-right: calc(100% - 42rem);
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Motion: one easing curve, short durations, off when the visitor asks
+   ------------------------------------------------------------------------- */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+
+@keyframes draw-rule {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .enter {
+    animation: rise 700ms var(--ease-editorial) both;
+    animation-delay: calc(var(--enter-step, 0) * 80ms);
+  }
+
+  .enter-rule {
+    transform-origin: left;
+    animation: draw-rule 900ms var(--ease-editorial) both;
+    animation-delay: calc(var(--enter-step, 0) * 80ms);
+  }
+
+  /* Scroll-linked reveal, only where the browser can run it off the main thread */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 28%;
+    }
+  }
+
+  .page-enter-active,
+  .page-leave-active {
+    transition: opacity 180ms var(--ease-editorial), transform 180ms var(--ease-editorial);
+  }
+
+  .page-enter-from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+
+  .page-leave-to {
+    opacity: 0;
   }
 }

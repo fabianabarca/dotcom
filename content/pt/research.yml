@@ -1,0 +1,29 @@
+seo:
+  title: "Pesquisa em mobilidade e sistemas de informação"
+  description: "Pesquisa de Fabián Abarca sobre dados de transporte público, informação em tempo real, previsão e interoperabilidade."
+title: "Investigar os sistemas *por trás da mobilidade*"
+description: "Minha pesquisa explora como os sistemas de informação podem tornar o transporte público mais compreensível, interoperável e atento às necessidades de quem o utiliza."
+links:
+  - label: "Conheça os projetos"
+    to: /pt/projetos
+    color: neutral
+content: |
+  ## De veículos em movimento à informação útil
+
+  O transporte público gera informação em veículos, infraestrutura, operadores e interfaces para passageiros. Para torná-la útil, coletar dados não basta: é preciso contar com modelos compartilhados, comunicação confiável e uma compreensão das decisões que as pessoas precisam tomar.
+
+  Minha pesquisa de doutorado aborda o projeto de sistemas de informação para o transporte público, incluindo as tecnologias, os canais de comunicação, as estruturas de dados padronizadas e os métodos de análise que conectam essas partes.
+
+  ## Informação em tempo real e previsão
+
+  Tenho interesse em transformar observações em informação oportuna e compreensível para passageiros e operadores. Uma linha de pesquisa é a previsão de horários de chegada com análise de séries temporais, aprendizado de máquina e abordagens adaptativas capazes de responder a mudanças na operação. Deriva de conceito e aprendizado online fazem parte dessa investigação.
+
+  ## Interoperabilidade e significado
+
+  Padrões como GTFS e GTFS Realtime oferecem uma linguagem comum para os dados de transporte. Também exploro tecnologias semânticas e ontologias para representar relações e facilitar a integração entre sistemas que não foram projetados em conjunto.
+
+  ## A arquitetura como questão de pesquisa
+
+  Um sistema de informação também é um sistema de engenharia: suas interfaces, fluxos de dados, infraestrutura e modos de falha determinam o que ele pode fazer. Procuro combinar análise e projeto de arquiteturas práticas, conectando questões sobre dados e previsão às condições de implementação.
+
+  Conheça os [projetos](/pt/projetos) ou [entre em contato](/pt/contato) para conversar sobre pesquisa e colaboração.

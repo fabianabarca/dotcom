@@ -1,35 +1,33 @@
 <script setup lang="ts">
 const { locale, locales, t } = useI18n()
 const switchLocalePath = useSwitchLocalePath()
-
-const flags: Record<string, string> = {
-  es: 'i-circle-flags-cr',
-  en: 'i-circle-flags-us',
-  pt: 'i-circle-flags-br'
-}
-
-const items = computed(() =>
-  locales.value.map(item => ({
-    label: item.name ?? item.code,
-    icon: flags[item.code],
-    to: switchLocalePath(item.code),
-    active: item.code === locale.value
-  }))
-)
 </script>
 
 <template>
-  <UDropdownMenu
-    :items="items"
-    :content="{ align: 'end' }"
+  <nav
+    :aria-label="t('language')"
+    class="flex items-center gap-0.5 annotation"
   >
-    <UButton
-      icon="i-lucide-globe"
-      color="neutral"
-      variant="ghost"
-      size="sm"
-      class="rounded-full"
-      :aria-label="t('language')"
-    />
-  </UDropdownMenu>
+    <template
+      v-for="(item, index) in locales"
+      :key="item.code"
+    >
+      <span
+        v-if="index"
+        aria-hidden="true"
+        class="text-dimmed"
+      >/</span>
+      <NuxtLink
+        :to="switchLocalePath(item.code)"
+        :hreflang="item.language"
+        :lang="item.code"
+        :aria-label="item.name"
+        :aria-current="item.code === locale ? 'true' : undefined"
+        class="inline-flex h-7 min-w-7 items-center justify-center transition-colors"
+        :class="item.code === locale ? 'text-highlighted font-medium' : 'text-muted hover:text-primary'"
+      >
+        {{ item.code }}
+      </NuxtLink>
+    </template>
+  </nav>
 </template>

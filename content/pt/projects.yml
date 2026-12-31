@@ -1,6 +1,33 @@
-title: Pesquisa e projetos do SIMOVI
-description: Plataformas de código aberto e estudos desenvolvidos no Laboratório de Sistemas Inteligentes de Mobilidade sobre informação, dados e análise para o transporte público.
+seo:
+  title: "Projetos e iniciativas"
+  description: "Conheça SIMOVI, Infobús, InfoTP e outros trabalhos que conectam sistemas de informação, engenharia e mobilidade."
+title: "Projetos: *ideias em prática*"
+description: "Estas iniciativas conectam perguntas de pesquisa ao trabalho de projetar sistemas de informação, software e infraestrutura compartilhada."
 links:
   - label: "Vamos colaborar"
     color: "neutral"
   - label: 'Envie um e-mail'
+content: |
+  ## SIMOVI
+
+  **Papel:** liderança do laboratório. **Situação:** pesquisa e desenvolvimento em andamento.
+
+  O Laboratório de Sistemas Inteligentes de Mobilidade reúne pesquisa aplicada e engenharia em torno do transporte público. Seu trabalho parte de um desafio recorrente: informação útil depende da capacidade de dados, sistemas e organizações trabalharem em conjunto. No SIMOVI, procuro conectar perguntas de pesquisa, decisões de arquitetura e colaboração com atores do transporte.
+
+  ## Infobús
+
+  **Papel:** projeto e desenvolvimento de sistemas de informação. **Situação:** em desenvolvimento.
+
+  O Infobús faz parte de uma iniciativa para levar informação de transporte a diferentes públicos e canais. O trabalho explora como coletar, processar e compartilhar dados programados e em tempo real com passageiros, operadores e autoridades. Padrões abertos e interfaces interoperáveis orientam o projeto; o alcance e a implementação de cada capacidade continuam evoluindo.
+
+  ## InfoTP
+
+  **Papel:** pesquisa e arquitetura de sistemas. **Situação:** trabalho em andamento.
+
+  O InfoTP integra o esforço mais amplo de compreender e projetar infraestrutura de informação para o transporte público. Reúne questões sobre estruturas de dados, comunicação, integração e projeto prático de sistemas. A intenção é conectar escolhas técnicas às necessidades e restrições dos sistemas reais de transporte.
+
+  ## Minha abordagem
+
+  Conforme o problema, o trabalho técnico pode envolver GTFS e GTFS Realtime, Python e Django, bancos de dados espaciais e de séries temporais, mensageria, APIs, aprendizado de máquina e modelos semânticos. São ferramentas, não fins em si: a arquitetura deve responder ao problema e continuar compreensível para quem a mantém.
+
+  Os projetos abaixo fazem parte do portfólio existente. Os papéis específicos e a situação atual ainda precisam ser confirmados. Para conversar sobre uma iniciativa, [entre em contato](/pt/contato).

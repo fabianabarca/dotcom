@@ -1,3 +1,14 @@
-title: Últimas publicaciones
-description: Notas sobre investigación, docencia y datos abiertos de transporte.
+seo:
+  title: "Ideas y notas"
+  description: "Ensayos y notas de Fabián Abarca sobre tecnología, movilidad, ingeniería, investigación y sociedad."
+title: "Ideas *y notas*"
+description: "Un espacio para pensar en voz alta sobre tecnología, movilidad, ingeniería, investigación y sus conexiones."
 links: []
+content: |
+  ## Pensar en voz alta
+
+  No toda idea útil comienza como un artículo académico o un proyecto terminado. Quiero reservar este espacio para exploraciones técnicas, preguntas surgidas de la práctica y observaciones sobre cómo los sistemas y las instituciones se influyen mutuamente.
+
+  Los temas pueden ir desde información de transporte, arquitectura de software y datos hasta educación en ingeniería y las decisiones implicadas en construir tecnología para las personas. Algunas notas serán provisionales; esa es parte de su propósito.
+
+  ¿Tiene una pregunta o una idea para explorar en conjunto? [Escríbame](/contacto).

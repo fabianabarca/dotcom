@@ -85,6 +85,7 @@ const createCollections = (locale: string) => ({
       image: z.string().nonempty().editor({ input: 'media' }),
       url: z.string().nonempty(),
       tags: z.array(z.string()),
+      status: z.enum(['in-progress', 'exploratory', 'completed']).optional(),
       date: z.date()
     })
   }),
@@ -92,6 +93,7 @@ const createCollections = (locale: string) => ({
     type: 'page',
     source: { include: `${locale}/blog/*.md`, prefix: '/blog' },
     schema: z.object({
+      draft: z.boolean().default(false),
       rawbody: z.string(),
       minRead: z.number(),
       date: z.date(),
@@ -101,9 +103,10 @@ const createCollections = (locale: string) => ({
   }),
   [`pages_${locale}`]: defineCollection({
     type: 'page',
-    source: ['projects', 'blog', 'publications', 'teaching'].map(name => ({ include: `${locale}/${name}.yml`, prefix: '' })),
+    source: ['research', 'projects', 'publications', 'teaching', 'blog', 'contact'].map(name => ({ include: `${locale}/${name}.yml`, prefix: '' })),
     schema: z.object({
       links: z.array(createButtonSchema()),
+      content: z.string().optional(),
       publications: z.array(z.object({
         type: z.enum(['journal', 'conference', 'report', 'thesis', 'software']),
         title: z.string(),
@@ -127,6 +130,7 @@ const createCollections = (locale: string) => ({
     source: { include: `${locale}/speaking.yml`, prefix: '' },
     schema: z.object({
       links: z.array(createButtonSchema()),
+      content: z.string().optional(),
       events: z.array(z.object({
         category: z.enum(['conference', 'talk', 'podcast']),
         title: z.string(),
@@ -141,6 +145,7 @@ const createCollections = (locale: string) => ({
     source: { include: `${locale}/about.yml`, prefix: '' },
     schema: z.object({
       content: z.string(),
+      draftContent: z.string().optional(),
       images: z.array(createImageSchema())
     })
   })

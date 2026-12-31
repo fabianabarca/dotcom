@@ -1,5 +1,14 @@
-title: Publications
-description: Peer-reviewed articles, conference papers, reports and software produced with SIMOVI.
+seo:
+  title: "Publications and Academic Work"
+  description: "Research publications, conference contributions, reports, and other academic work by Fabián Abarca."
+title: "Publications and *academic work*"
+description: "A place for the papers, conference contributions, reports, and other outputs that document the questions behind my work."
+content: |
+  ## Research made shareable
+
+  Publications make it possible to examine an idea in detail, place it in context, and invite others to build on it. This page is intended to bring together academic and technical work related to my research, including contributions beyond a single project.
+
+  Bibliographic records will appear here once titles, authors, venues, dates, and links have been verified. In the meantime, you can explore the [research themes](/en/research) or [contact me](/en/contact) about a specific topic.
 links:
   - label: Google Scholar
     to: "#"

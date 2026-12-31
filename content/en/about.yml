@@ -1,12 +1,25 @@
-title: About Me
-description: Professor, researcher and head of the Intelligent Mobility Systems Laboratory (SIMOVI) at the University of Costa Rica.
+seo:
+  title: "About Fabián Abarca"
+  description: "Meet Fabián Abarca, an electrical engineer and UCR professor connecting research, systems architecture, and public-purpose technology."
+title: "Curiosity, systems, and *the work of building*"
+description: "I'm Fabián Abarca, an electrical engineer and professor interested in the space between understanding a complex system and making it work."
 content: |
-  Hi, I'm **Fabián Abarca Calderón**, an engineer and professor at the **School of Electrical Engineering** of the **University of Costa Rica** (UCR), where I lead the **Intelligent Mobility Systems Laboratory (SIMOVI)**.
+  I'm an electrical engineer and professor at the **School of Electrical Engineering at the University of Costa Rica**. My work moves between research, software, data, and the practical decisions involved in bringing technology into the world.
 
-  ### Research
+  ## An engineer's perspective
 
-  My research focuses on digital technologies, data analytics and information systems for public transportation. At SIMOVI we build open, standards-based tools (GTFS Schedule and Realtime, passenger information platforms, vehicle telemetry and arrival time prediction) that improve transit accessibility and operational efficiency.
+  I'm drawn to questions that cross boundaries: how a data model becomes a useful interface, how independently designed systems communicate, and how an architecture can remain understandable as its responsibilities grow. I enjoy working through the details without losing sight of the people and institutions a system is meant to serve.
 
+  ## From research to working systems
+
+  I lead SIMOVI, the Intelligent Mobility Systems Laboratory, where public transportation provides a setting for bringing many of these interests together. The work connects information systems and open standards with questions about mobility and public institutions. My doctoral research explores the design of transportation information systems and the analysis of their data.
+
+  ## A wider field of interests
+
+  Beyond any single project, I follow ideas in distributed systems, data engineering, machine learning, semantic technologies, and digital public infrastructure. I see teaching and writing as ways to examine those ideas, explain them clearly, and keep learning in conversation with others.
+
+  Explore my [research](/en/research) and [projects](/en/projects), or [get in touch](/en/contact).
+draftContent: |
   [PLACEHOLDER: research interests, current questions and long-term vision.]
 
   ### Education
@@ -15,15 +28,9 @@ content: |
   - M.Sc., [PLACEHOLDER: field, institution, year]
   - [PLACEHOLDER: B.Sc., Engineering, institution, year]
 
-  ### Teaching and mentoring
-
-  I teach courses in engineering design and related topics at UCR and supervise undergraduate and graduate projects. See the [teaching](/en/teaching) page for details.
-
   ### Beyond the lab
 
   [PLACEHOLDER: personal interests, community projects, open source involvement.]
-
-  Feel free to browse the [research projects](/en/research) or reach out at [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).
 images:
   # PLACEHOLDER: replace with your own photos
   - src: https://picsum.photos/600/800?random=11

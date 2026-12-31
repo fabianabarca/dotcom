@@ -12,15 +12,18 @@ if (!page.value) {
 }
 
 useSeoMeta({
-  title: page.value?.seo?.title || page.value?.title,
-  ogTitle: page.value?.seo?.title || page.value?.title,
+  title: page.value?.seo?.title || plainHeadline(page.value?.title),
+  ogTitle: page.value?.seo?.title || plainHeadline(page.value?.title),
   description: page.value?.seo?.description || page.value?.description,
   ogDescription: page.value?.seo?.description || page.value?.description
 })
 
+const links = computed(() => page.value?.links?.filter(link => link.to && link.to !== '#') || [])
+
 const groupedByYear = computed(() => {
-  const groups: Record<number, NonNullable<typeof page.value>['publications']> = {}
+  const groups: Record<number, NonNullable<NonNullable<typeof page.value>['publications']>> = {}
   for (const publication of page.value?.publications || []) {
+    if (hasPlaceholder(publication.title, publication.authors, publication.venue)) continue
     (groups[publication.year] ||= []).push(publication)
   }
   return Object.entries(groups).sort(([a], [b]) => Number(b) - Number(a))
@@ -28,59 +31,61 @@ const groupedByYear = computed(() => {
 </script>
 
 <template>
-  <UPage v-if="page">
-    <UPageHero
+  <div v-if="page">
+    <PageHeader
+      name="publications"
       :title="page.title"
       :description="page.description"
-      :links="page.links"
-      :ui="{
-        title: '!mx-0 text-left',
-        description: '!mx-0 text-left',
-        links: 'justify-start'
-      }"
-    />
-    <UPageSection :ui="{ container: '!pt-0' }">
-      <div
-        v-for="[year, items] in groupedByYear"
-        :key="year"
-        class="grid grid-cols-1 lg:grid-cols-3 lg:gap-8 mb-16 last:mb-0"
+    >
+      <template
+        v-if="links.length"
+        #default
       >
-        <div class="lg:col-span-1 mb-4 lg:mb-0">
-          <h2 class="lg:sticky lg:top-16 text-xl font-semibold tracking-tight text-highlighted">
-            {{ year }}
-          </h2>
-        </div>
+        <UButton
+          v-for="link in links"
+          :key="link.label"
+          v-bind="link"
+          size="lg"
+        />
+      </template>
+    </PageHeader>
 
-        <div class="lg:col-span-2 space-y-8">
-          <div
+    <UContainer class="pt-14 md:pt-20">
+      <EditorialProse
+        v-if="page.content"
+        :value="page.content"
+      />
+
+      <div class="mt-14 space-y-14 md:mt-20">
+        <div
+          v-if="!groupedByYear.length"
+          class="grid-editorial"
+        >
+          <EmptyNote
+            :text="t('content.publicationsEmpty')"
+            class="col-span-4 md:col-span-7 md:col-start-6"
+          />
+        </div>
+        <LedgerGroup
+          v-for="[year, items] in groupedByYear"
+          :key="year"
+          :title="year"
+          numeric
+        >
+          <LedgerEntry
             v-for="(item, index) in items"
             :key="`${year}-${index}`"
-            class="group relative pl-6 border-l border-default"
+            :title="item.title"
+            :meta="t(`publicationTypes.${item.type}`)"
+            :to="item.url && item.url !== '#' ? item.url : undefined"
           >
-            <NuxtLink
-              v-if="item.url"
-              :to="item.url"
-              target="_blank"
-              class="absolute inset-0"
-            />
-            <UBadge
-              :label="t(`publicationTypes.${item.type}`)"
-              color="neutral"
-              variant="subtle"
-              class="mb-2"
-            />
-            <h3 class="text-lg font-semibold text-highlighted">
-              {{ item.title }}
-            </h3>
-            <p class="text-sm text-muted mt-1">
-              {{ item.authors }}
-            </p>
-            <p class="text-sm text-muted italic">
+            <p>{{ item.authors }}</p>
+            <p class="font-serif text-lg italic">
               {{ item.venue }}
             </p>
-          </div>
-        </div>
+          </LedgerEntry>
+        </LedgerGroup>
       </div>
-    </UPageSection>
-  </UPage>
+    </UContainer>
+  </div>
 </template>

@@ -1,5 +1,14 @@
-title: Publicaciones
-description: Artículos arbitrados, ponencias, informes y software producidos con SIMOVI.
+seo:
+  title: "Publicaciones y trabajo académico"
+  description: "Publicaciones de investigación, ponencias, informes y otros trabajos académicos de Fabián Abarca."
+title: "Publicaciones y *trabajo académico*"
+description: "Un espacio para los artículos, ponencias, informes y otros resultados que documentan las preguntas detrás de mi trabajo."
+content: |
+  ## Investigación para compartir
+
+  Una publicación permite examinar una idea en detalle, situarla en contexto e invitar a otras personas a desarrollarla. Esta página busca reunir trabajo académico y técnico relacionado con mi investigación, más allá de un proyecto particular.
+
+  Las referencias se incorporarán cuando se hayan confirmado los títulos, autores, medios de publicación, fechas y enlaces. Mientras tanto, puede conocer las [líneas de investigación](/investigacion) o [escribirme](/contacto) sobre un tema específico.
 links:
   - label: Google Scholar
     to: "#"

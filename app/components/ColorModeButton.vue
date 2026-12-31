@@ -9,7 +9,7 @@ const switchTheme = () => {
 }
 
 const startViewTransition = (event: MouseEvent) => {
-  if (!document.startViewTransition) {
+  if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     switchTheme()
     return
   }
@@ -52,11 +52,11 @@ const startViewTransition = (event: MouseEvent) => {
       color="neutral"
       variant="ghost"
       size="sm"
-      class="rounded-full"
+      square
       @click="startViewTransition"
     />
     <template #fallback>
-      <div class="size-4" />
+      <div class="size-7" />
     </template>
   </ClientOnly>
 </template>

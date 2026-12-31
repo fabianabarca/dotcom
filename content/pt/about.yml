@@ -1,12 +1,25 @@
-title: Sobre mim
-description: Professor, pesquisador e responsável pelo Laboratório de Sistemas Inteligentes de Mobilidade (SIMOVI) da Universidade da Costa Rica.
+seo:
+  title: "Sobre Fabián Abarca"
+  description: "Conheça Fabián Abarca, engenheiro eletricista e professor da UCR que conecta pesquisa, arquitetura de sistemas e tecnologia de interesse público."
+title: "Curiosidade, sistemas e *a prática de construir*"
+description: "Sou Fabián Abarca, engenheiro eletricista e professor. Interessa-me o caminho entre compreender um sistema complexo e fazê-lo funcionar."
 content: |
-  Olá, sou **Fabián Abarca Calderón**, engenheiro e professor da **Escola de Engenharia Elétrica** da **Universidade da Costa Rica** (UCR), onde lidero o **Laboratório de Sistemas Inteligentes de Mobilidade (SIMOVI)**.
+  Sou engenheiro eletricista e professor da **Escola de Engenharia Elétrica da Universidade da Costa Rica**. Meu trabalho transita entre pesquisa, software, dados e as decisões práticas necessárias para levar uma tecnologia ao mundo real.
 
-  ### Pesquisa
+  ## Um olhar de engenheiro
 
-  Minha pesquisa se concentra em tecnologias digitais, análise de dados e sistemas de informação para o transporte público. No SIMOVI construímos ferramentas abertas e baseadas em padrões (GTFS Schedule e Realtime, plataformas de informação ao passageiro, telemetria de veículos e previsão de tempos de chegada) que melhoram a acessibilidade e a eficiência operacional do transporte.
+  Gosto de perguntas que atravessam áreas: como um modelo de dados se transforma em uma interface útil, como sistemas projetados separadamente se comunicam e como manter uma arquitetura compreensível à medida que suas responsabilidades crescem. Procuro cuidar dos detalhes sem perder de vista as pessoas e instituições a quem um sistema deve servir.
 
+  ## Da pesquisa aos sistemas
+
+  Lidero o SIMOVI, Laboratório de Sistemas Inteligentes de Mobilidade, onde o transporte público reúne muitos desses interesses. O trabalho conecta sistemas de informação e padrões abertos a questões de mobilidade e instituições públicas. Minha pesquisa de doutorado explora o projeto de sistemas de informação para transporte e a análise de seus dados.
+
+  ## Interesses que se encontram
+
+  Além de um projeto específico, acompanho ideias em sistemas distribuídos, engenharia de dados, aprendizado de máquina, tecnologias semânticas e infraestrutura pública digital. Vejo o ensino e a escrita como formas de examinar essas ideias, explicá-las com clareza e continuar aprendendo em diálogo com outras pessoas.
+
+  Conheça minha [pesquisa](/pt/pesquisa) e meus [projetos](/pt/projetos), ou [entre em contato](/pt/contato).
+draftContent: |
   [PLACEHOLDER: interesses de pesquisa, questões atuais e visão de longo prazo.]
 
   ### Formação
@@ -15,15 +28,9 @@ content: |
   - M.Sc., [PLACEHOLDER: área, instituição, ano]
   - [PLACEHOLDER: Bacharelado em Engenharia, instituição, ano]
 
-  ### Docência e mentoria
-
-  Leciono cursos de projeto em engenharia e temas relacionados na UCR e oriento projetos de graduação e pós-graduação. Veja a página de [docência](/pt/docencia) para mais detalhes.
-
   ### Além do laboratório
 
   [PLACEHOLDER: interesses pessoais, projetos comunitários, participação em código aberto.]
-
-  Fique à vontade para explorar os [projetos de pesquisa](/pt/pesquisa) ou escrever para [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).
 images:
   # PLACEHOLDER: substituir por fotos próprias
   - src: https://picsum.photos/600/800?random=11

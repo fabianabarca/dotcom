@@ -1,12 +1,13 @@
 <script setup lang="ts">
-import * as uiLocales from '@nuxt/ui/locale'
+import { en, es, pt } from '@nuxt/ui/locale'
 
 const colorMode = useColorMode()
 const { locale } = useI18n()
 
-const uiLocale = computed(() => uiLocales[locale.value as 'es' | 'en' | 'pt'])
+const uiLocales = { en, es, pt }
+const uiLocale = computed(() => uiLocales[locale.value as keyof typeof uiLocales])
 
-const color = computed(() => colorMode.value === 'dark' ? '#020618' : 'white')
+const color = computed(() => colorMode.value === 'dark' ? '#181715' : '#f6f3eb')
 
 useHead({
   meta: [
@@ -15,7 +16,8 @@ useHead({
     { key: 'theme-color', name: 'theme-color', content: color }
   ],
   link: [
-    { rel: 'icon', href: '/favicon.ico' }
+    { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
+    { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }
   ],
   htmlAttrs: {
     lang: locale
@@ -34,7 +36,10 @@ const navLinks = useNavLinks()
 <template>
   <UApp :locale="uiLocale">
     <NuxtLayout>
-      <UMain class="relative">
+      <UMain
+        id="main"
+        class="relative"
+      >
         <NuxtPage />
       </UMain>
     </NuxtLayout>

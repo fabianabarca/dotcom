@@ -17,6 +17,10 @@ export default defineNuxtConfig({
     enabled: true
   },
 
+  app: {
+    pageTransition: { name: 'page', mode: 'out-in' }
+  },
+
   css: ['~/assets/css/main.css'],
 
   compatibilityDate: '2024-11-01',
@@ -39,6 +43,14 @@ export default defineNuxtConfig({
     }
   },
 
+  fonts: {
+    families: [
+      { name: 'Schibsted Grotesk', provider: 'google', weights: ['400 900'], styles: ['normal', 'italic'] },
+      { name: 'Instrument Serif', provider: 'google', weights: [400], styles: ['normal', 'italic'] },
+      { name: 'Inconsolata', provider: 'google', weights: [400, 500], styles: ['normal'] }
+    ]
+  },
+
   i18n: {
     defaultLocale: 'es',
     strategy: 'prefix_except_default',
@@ -50,11 +62,13 @@ export default defineNuxtConfig({
     ],
     customRoutes: 'config',
     pages: {
-      projects: { es: '/investigacion', en: '/research', pt: '/pesquisa' },
+      research: { es: '/investigacion', en: '/research', pt: '/pesquisa' },
+      projects: { es: '/proyectos', en: '/projects', pt: '/projetos' },
       publications: { es: '/publicaciones', en: '/publications', pt: '/publicacoes' },
       teaching: { es: '/docencia', en: '/teaching', pt: '/docencia' },
       speaking: { es: '/charlas', en: '/talks', pt: '/palestras' },
-      about: { es: '/acerca-de', en: '/about', pt: '/sobre' }
+      about: { es: '/acerca-de', en: '/about', pt: '/sobre' },
+      contact: { es: '/contacto', en: '/contact', pt: '/contato' }
     }
   },
 

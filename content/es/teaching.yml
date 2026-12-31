@@ -1,5 +1,20 @@
-title: Docencia
-description: Cursos impartidos y dirección de estudiantes en la Universidad de Costa Rica.
+seo:
+  title: "Docencia y educación en ingeniería"
+  description: "El enfoque de Fabián Abarca sobre la enseñanza de la ingeniería, el pensamiento sistémico y el aprendizaje mediante el diseño."
+title: "Enseñar ingeniería *como forma de pensar*"
+description: "La educación en ingeniería abre oportunidades para hacer mejores preguntas, trabajar con otras personas y comprender las consecuencias de nuestras decisiones de diseño."
+content: |
+  ## Aprender mediante el diseño
+
+  Soy profesor de la Escuela de Ingeniería Eléctrica de la Universidad de Costa Rica. Me interesa que el estudiantado conecte los conceptos con el trabajo abierto de definir un problema, considerar alternativas, construir y revisar.
+
+  ## Sistemas, colaboración y claridad
+
+  Las decisiones técnicas rara vez están aisladas. Valoro una educación en ingeniería que considere interfaces, restricciones, personas y el sistema en su conjunto, junto con la importancia de comunicar y colaborar con claridad.
+
+  ## Consultas de estudiantes
+
+  Los detalles de cursos y dirección dependen de la actividad y la disponibilidad. Si es estudiante y le interesa mi trabajo, puede [escribirme](/contacto) con un poco de contexto sobre sus intereses.
 links:
   - label: Consultas sobre dirección
     icon: i-lucide-mail

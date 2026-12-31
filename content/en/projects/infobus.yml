@@ -1,4 +1,5 @@
 title: Infobús
+status: in-progress
 description: Information distribution platform for passenger transit services built on GTFS Schedule and GTFS Realtime, with web, mobile, signage, CMS and analytics front ends.
 # PLACEHOLDER image: replace with a project screenshot or diagram
 image: https://picsum.photos/800/450?random=21

@@ -1,5 +1,20 @@
-title: Docência
-description: Cursos ministrados e orientação de estudantes na Universidade da Costa Rica.
+seo:
+  title: "Docência e formação em engenharia"
+  description: "A abordagem de Fabián Abarca para o ensino de engenharia, o pensamento sistêmico e a aprendizagem pelo projeto."
+title: "Ensinar engenharia *como forma de pensar*"
+description: "A formação em engenharia oferece oportunidades para fazer perguntas melhores, trabalhar em conjunto e compreender as consequências das escolhas de projeto."
+content: |
+  ## Aprender projetando
+
+  Sou professor da Escola de Engenharia Elétrica da Universidade da Costa Rica. Tenho interesse em ajudar estudantes a conectar conceitos ao trabalho aberto de definir problemas, considerar alternativas, construir e revisar.
+
+  ## Sistemas, colaboração e clareza
+
+  Decisões técnicas raramente existem isoladas. Valorizo uma formação que considere interfaces, restrições, pessoas e o sistema como um todo, além da importância de comunicar e colaborar com clareza.
+
+  ## Para estudantes
+
+  Detalhes sobre disciplinas e orientação dependem da atividade e da disponibilidade. Se você é estudante e tem interesse no meu trabalho, [entre em contato](/pt/contato) e conte um pouco sobre seus interesses.
 links:
   - label: Consultas sobre orientação
     icon: i-lucide-mail
