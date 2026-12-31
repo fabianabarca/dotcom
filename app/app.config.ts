@@ -1,21 +1,20 @@
 export default defineAppConfig({
   global: {
     picture: {
-      dark: 'https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      light: 'https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      alt: 'My profile picture'
+      dark: 'https://github.com/fabianabarca.png',
+      light: 'https://github.com/fabianabarca.png',
+      alt: 'Fabián Abarca'
     },
+    // PLACEHOLDER: replace with your scheduling link (e.g., Cal.com, Calendly)
     meetingLink: 'https://cal.com/',
-    email: 'ui-pro@nuxt.com',
+    email: 'fabian.abarca@ucr.ac.cr',
     available: true
   },
   ui: {
     colors: {
       primary: 'blue',
       neutral: 'neutral'
-    }
-  },
-  uiPro: {
+    },
     pageHero: {
       slots: {
         container: 'py-18 sm:py-24 lg:py-32',
@@ -25,28 +24,33 @@ export default defineAppConfig({
     }
   },
   footer: {
-    credits: `Copyright © ${new Date().getFullYear()}`,
+    credits: `© ${new Date().getFullYear()} Fabián Abarca · SIMOVI, University of Costa Rica`,
     colorMode: false,
     links: [{
-      'icon': 'i-simple-icons-nuxtdotjs',
-      'to': 'https://nuxt.com',
+      'icon': 'i-simple-icons-github',
+      'to': 'https://github.com/fabianabarca',
       'target': '_blank',
-      'aria-label': 'Nuxt Website'
-    }, {
-      'icon': 'i-simple-icons-discord',
-      'to': 'https://discord.com/invite/ps2h6QT',
-      'target': '_blank',
-      'aria-label': 'Nuxt UI on Discord'
-    }, {
-      'icon': 'i-simple-icons-x',
-      'to': 'https://x.com/nuxt_js',
-      'target': '_blank',
-      'aria-label': 'Nuxt on X'
+      'aria-label': 'Fabián Abarca on GitHub'
     }, {
       'icon': 'i-simple-icons-github',
-      'to': 'https://github.com/nuxt/ui',
+      'to': 'https://github.com/simovilab',
       'target': '_blank',
-      'aria-label': 'Nuxt UI on GitHub'
+      'aria-label': 'SIMOVI on GitHub'
+    }, {
+      'icon': 'i-simple-icons-googlescholar',
+      'to': '#',
+      'target': '_blank',
+      'aria-label': 'Google Scholar (PLACEHOLDER)'
+    }, {
+      'icon': 'i-simple-icons-orcid',
+      'to': '#',
+      'target': '_blank',
+      'aria-label': 'ORCID (PLACEHOLDER)'
+    }, {
+      'icon': 'i-simple-icons-linkedin',
+      'to': '#',
+      'target': '_blank',
+      'aria-label': 'LinkedIn (PLACEHOLDER)'
     }]
   }
 })

@@ -1,27 +1,32 @@
 title: About Me
-description: Learn more about my journey as a Boston-based UX/UI Designer & Front-End Developer, my design philosophy, and my passion for crafting intuitive digital experiences.
+description: Professor, researcher and head of the Intelligent Mobility Systems Laboratory (SIMOVI) at the University of Costa Rica.
 content: |
-  Hi, I'm **Emma Thompson**, a UX/UI Designer and Front-End Developer based right here in Boston. For the past six years, I've been immersed in the world of digital product creation, focusing on building experiences that are not just functional, but genuinely intuitive and engaging for users.
+  Hi, I'm **Fabián Abarca Calderón**, an engineer and professor at the **School of Electrical Engineering** of the **University of Costa Rica** (UCR), where I lead the **Intelligent Mobility Systems Laboratory (SIMOVI)**.
 
-  My path started at **Boston University**, where I earned a degree in Interactive Design. It was there I discovered my dual passion for the visual language of design and the logical puzzle of code. Since then, I've honed my skills in both areas, believing that the best digital products are born from a deep understanding of both aesthetics and implementation.
+  ### Research
 
-  ### My Design Philosophy
+  My research focuses on digital technologies, data analytics and information systems for public transportation. At SIMOVI we build open, standards-based tools (GTFS Schedule and Realtime, passenger information platforms, vehicle telemetry and arrival time prediction) that improve transit accessibility and operational efficiency.
 
-  My design philosophy is rooted in **empathy** and **problem-solving**. I believe great design starts with understanding the 'why' – the user's needs, motivations, and pain points. I use research, iterative prototyping (often with tools like Figma), and user testing to ensure the solutions I build are truly effective.
+  [PLACEHOLDER: research interests, current questions and long-term vision.]
 
-  I strive to create interfaces that feel effortless, where functionality and beauty work hand-in-hand. Whether I'm crafting pixel-perfect UIs or writing clean Vue.js/Nuxt.js code, my focus is always on creating value for the end-user.
+  ### Education
 
-  ### What Drives Me
+  - [PLACEHOLDER: Ph.D., field, institution, year]
+  - M.Sc., [PLACEHOLDER: field, institution, year]
+  - [PLACEHOLDER: B.Sc., Engineering, institution, year]
 
-  What keeps me excited about this work is the constant learning and the challenge of translating complex ideas into simple, elegant solutions. There's nothing more rewarding than seeing a design come to life and knowing it's making someone's digital interaction easier or more enjoyable.
+  ### Teaching and mentoring
 
-  ### Beyond the Screen
+  I teach courses in engineering design and related topics at UCR and supervise undergraduate and graduate projects. See the [teaching](/teaching) page for details.
 
-  When I'm not designing or coding, you might find me exploring Boston's latest coffee shops, hiking nearby trails, or occasionally contributing to open-source projects.
+  ### Beyond the lab
 
-  Thanks for stopping by. Feel free to browse my [projects](/projects) or [get in touch](/#contact) if you'd like to collaborate!
+  [PLACEHOLDER: personal interests, community projects, open source involvement.]
+
+  Feel free to browse the [research projects](/projects) or reach out at [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).
 images:
-  - src: https://images.unsplash.com/photo-1744877478622-a78c7a3336f6?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-    alt: My coffee workspace
-  - src: https://images.unsplash.com/photo-1744429523595-2c06b8611242?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-    alt: My trip to Tokyo
+  # PLACEHOLDER: replace with your own photos
+  - src: https://picsum.photos/600/800?random=11
+    alt: "PLACEHOLDER: at the lab"
+  - src: https://picsum.photos/600/800?random=12
+    alt: "PLACEHOLDER: at a conference"

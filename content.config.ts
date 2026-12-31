@@ -29,11 +29,6 @@ const createAuthorSchema = () => z.object({
   avatar: createImageSchema().optional()
 })
 
-const createTestimonialSchema = () => z.object({
-  quote: z.string(),
-  author: createAuthorSchema()
-})
-
 export default defineContentConfig({
   collections: {
     index: defineCollection({
@@ -47,7 +42,7 @@ export default defineContentConfig({
         about: createBaseSchema(),
         experience: createBaseSchema().extend({
           items: z.array(z.object({
-            date: z.date(),
+            date: z.string(),
             position: z.string(),
             company: z.object({
               name: z.string(),
@@ -57,7 +52,14 @@ export default defineContentConfig({
             })
           }))
         }),
-        testimonials: z.array(createTestimonialSchema()),
+        lab: createBaseSchema().extend({
+          links: z.array(createButtonSchema()),
+          areas: z.array(z.object({
+            title: z.string(),
+            description: z.string(),
+            icon: z.string().editor({ input: 'icon' })
+          }))
+        }),
         blog: createBaseSchema(),
         faq: createBaseSchema().extend({
           categories: z.array(
@@ -89,6 +91,7 @@ export default defineContentConfig({
       type: 'page',
       source: 'blog/*.md',
       schema: z.object({
+        rawbody: z.string(),
         minRead: z.number(),
         date: z.date(),
         image: z.string().nonempty().editor({ input: 'media' }),
@@ -99,10 +102,28 @@ export default defineContentConfig({
       type: 'page',
       source: [
         { include: 'projects.yml' },
-        { include: 'blog.yml' }
+        { include: 'blog.yml' },
+        { include: 'publications.yml' },
+        { include: 'teaching.yml' }
       ],
       schema: z.object({
-        links: z.array(createButtonSchema())
+        links: z.array(createButtonSchema()),
+        publications: z.array(z.object({
+          type: z.enum(['Journal article', 'Conference paper', 'Report', 'Thesis', 'Dataset & software']),
+          title: z.string(),
+          authors: z.string(),
+          venue: z.string(),
+          year: z.number(),
+          url: z.string().optional()
+        })).optional(),
+        courses: z.array(z.object({
+          code: z.string(),
+          title: z.string(),
+          institution: z.string(),
+          period: z.string(),
+          description: z.string(),
+          url: z.string().optional()
+        })).optional()
       })
     }),
     speaking: defineCollection({
@@ -123,7 +144,7 @@ export default defineContentConfig({
       type: 'page',
       source: 'about.yml',
       schema: z.object({
-        content: z.object({}),
+        content: z.string(),
         images: z.array(createImageSchema())
       })
     })

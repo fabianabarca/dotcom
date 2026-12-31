@@ -5,15 +5,23 @@ export const navLinks: NavigationMenuItem[] = [{
   icon: 'i-lucide-home',
   to: '/'
 }, {
-  label: 'Projects',
-  icon: 'i-lucide-folder',
+  label: 'Research',
+  icon: 'i-lucide-flask-conical',
   to: '/projects'
+}, {
+  label: 'Publications',
+  icon: 'i-lucide-book-open',
+  to: '/publications'
+}, {
+  label: 'Teaching',
+  icon: 'i-lucide-graduation-cap',
+  to: '/teaching'
 }, {
   label: 'Blog',
   icon: 'i-lucide-file-text',
   to: '/blog'
 }, {
-  label: 'Speaking',
+  label: 'Talks',
   icon: 'i-lucide-mic',
   to: '/speaking'
 }, {

@@ -26,7 +26,7 @@ export default defineNuxtSchema({
           title: 'Email',
           description: 'Your email address.',
           icon: 'lucide:mail',
-          default: 'ui-pro@nuxt.com'
+          default: 'fabian.abarca@ucr.ac.cr'
         }),
         picture: group({
           title: 'Picture',

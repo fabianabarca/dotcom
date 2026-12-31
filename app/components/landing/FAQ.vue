@@ -50,9 +50,9 @@ const ui = {
           }"
         >
           <template #body="{ item: _item }">
-            <MDC
+            <AppMarkdown
               :value="_item.content"
-              unwrap="p"
+              unwrap
               class="px-4"
             />
           </template>

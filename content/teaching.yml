@@ -1,0 +1,18 @@
+title: Teaching
+description: Courses taught and student supervision at the University of Costa Rica.
+links:
+  - label: Supervision inquiries
+    icon: i-lucide-mail
+    color: neutral
+courses:
+  - code: IE-1003
+    title: Introduction to Engineering Systems Design
+    institution: School of Electrical Engineering, University of Costa Rica
+    period: "[PLACEHOLDER: semesters taught]"
+    description: "Introductory course using Git and GitHub for collaborative engineering design. [PLACEHOLDER: confirm title and description]"
+  - code: "[PLACEHOLDER: code]"
+    title: "[PLACEHOLDER: course title]"
+    institution: "[PLACEHOLDER: school, university]"
+    period: "[PLACEHOLDER: semesters taught]"
+    description: "[PLACEHOLDER: short course description]"
+    url: "#"

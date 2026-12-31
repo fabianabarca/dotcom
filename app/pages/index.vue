@@ -29,8 +29,8 @@ useSeoMeta({
       <LandingAbout :page />
       <LandingWorkExperience :page />
     </UPageSection>
+    <LandingLab :page />
     <LandingBlog :page />
-    <LandingTestimonials :page />
     <LandingFAQ :page />
   </UPage>
 </template>
