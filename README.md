@@ -66,7 +66,14 @@ Locally preview production build:
 pnpm preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Deployment
+
+The site is deployed on [Vercel](https://vercel.com) at <https://fabianabarca.com>. Vercel detects Nuxt and needs no configuration file.
+
+- **Production** deploys from `main`; every other branch and pull request gets a preview deployment.
+- The canonical URL is set in `nuxt.config.ts` (`site.url`).
+- To edit with Nuxt Studio in production, add `STUDIO_GITHUB_CLIENT_ID` and `STUDIO_GITHUB_CLIENT_SECRET` to the Vercel project's environment variables (see `.env.example`).
+- DNS: point the apex domain and `www` to Vercel with the records shown under the project's **Domains** settings.
 
 ## Renovate integration
 

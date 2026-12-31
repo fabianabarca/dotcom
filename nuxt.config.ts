@@ -23,6 +23,11 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  site: {
+    url: 'https://fabianabarca.com',
+    name: 'Fabián Abarca'
+  },
+
   compatibilityDate: '2024-11-01',
 
   nitro: {
