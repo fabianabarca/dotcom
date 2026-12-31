@@ -12,6 +12,9 @@
     "lint:fix": "eslint . --fix",
     "typecheck": "nuxt typecheck"
   },
+  "engines": {
+    "node": ">=26"
+  },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.57",
     "@iconify-json/simple-icons": "^1.2.43",
