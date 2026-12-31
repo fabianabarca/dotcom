@@ -1,14 +1,18 @@
 <script setup lang="ts">
 const route = useRoute()
+const { locale, t } = useI18n()
+const localePath = useLocalePath()
 
-const { data: page } = await useAsyncData(route.path, () =>
-  queryCollection('blog').path(route.path).first()
+const postPath = `/blog/${[route.params.slug].flat().join('/')}`
+
+const { data: page } = await useAsyncData(`${locale.value}-${postPath}`, () =>
+  queryCollection(localeCollection('blog', locale.value)).path(postPath).first()
 )
 if (!page.value) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
-const { data: surround } = await useAsyncData(`${route.path}-surround`, () =>
-  queryCollectionItemSurroundings('blog', route.path, {
+const { data: surround } = await useAsyncData(`${locale.value}-${postPath}-surround`, () =>
+  queryCollectionItemSurroundings(localeCollection('blog', locale.value), postPath, {
     fields: ['description']
-  })
+  }).then(items => items.map(item => item && { ...item, path: localePath(item.path) }))
 )
 
 const title = page.value?.seo?.title || page.value?.title
@@ -26,7 +30,7 @@ useSeoMeta({
 const articleLink = computed(() => `${window?.location}`)
 
 const formatDate = (dateString: string) => {
-  return new Date(dateString).toLocaleDateString('en-US', {
+  return new Date(dateString).toLocaleDateString(locale.value, {
     year: 'numeric',
     month: 'short',
     day: 'numeric'
@@ -39,11 +43,11 @@ const formatDate = (dateString: string) => {
     <UContainer class="relative min-h-screen">
       <UPage v-if="page">
         <ULink
-          to="/blog"
+          :to="localePath('blog')"
           class="text-sm flex items-center gap-1"
         >
           <UIcon name="lucide:chevron-left" />
-          Blog
+          {{ t('blog.back') }}
         </ULink>
         <div class="flex flex-col gap-3 mt-8">
           <div class="flex text-xs text-muted items-center justify-center gap-2">
@@ -54,7 +58,7 @@ const formatDate = (dateString: string) => {
               -
             </span>
             <span v-if="page.minRead">
-              {{ page.minRead }} MIN READ
+              {{ t('blog.minRead', { n: page.minRead }) }}
             </span>
           </div>
           <NuxtImg
@@ -89,8 +93,8 @@ const formatDate = (dateString: string) => {
               size="sm"
               variant="link"
               color="neutral"
-              label="Copy link"
-              @click="copyToClipboard(articleLink, 'Article link copied to clipboard')"
+              :label="t('blog.copyLink')"
+              @click="copyToClipboard(articleLink, t('blog.linkCopied'))"
             />
           </div>
           <UContentSurround :surround />

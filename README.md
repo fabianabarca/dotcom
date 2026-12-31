@@ -12,7 +12,9 @@ Markdown is rendered with [Comark](https://comark.dev) (`@comark/vue`) through `
 
 ## Editing content
 
-All content lives in `content/` (YAML and Markdown). Entries marked `[PLACEHOLDER ...]` or with `picsum.photos` images are unknown details to replace. Search for them with `grep -rn PLACEHOLDER content app`.
+The site is trilingual with `@nuxtjs/i18n`: Spanish (default, no URL prefix), English (`/en`) and Portuguese (`/pt`). Page slugs are translated (e.g. `/investigacion`, `/en/research`, `/pt/pesquisa`); they are configured in `nuxt.config.ts` (`i18n.customRoutes`/`pages`). UI strings live in `i18n/locales/*.json`.
+
+All content lives in `content/{es,en,pt}/` (YAML and Markdown) with identical file names in each language folder,. Keep `type`/`category` enum keys (e.g. `journal`, `talk`) identical across languages. Entries marked `[PLACEHOLDER ...]` or with `picsum.photos` images are unknown details to replace. Search for them with `grep -rn PLACEHOLDER content app`.
 
 ## Setup
 

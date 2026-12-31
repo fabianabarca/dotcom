@@ -1,0 +1,50 @@
+{
+  "nav": {
+    "home": "Início",
+    "research": "Pesquisa",
+    "publications": "Publicações",
+    "teaching": "Docência",
+    "blog": "Blog",
+    "talks": "Palestras",
+    "about": "Sobre"
+  },
+  "language": "Idioma",
+  "theme": {
+    "switch": "Mudar para o modo {mode}"
+  },
+  "hero": {
+    "available": "Aberto a colaborações",
+    "unavailable": "Indisponível no momento"
+  },
+  "projects": {
+    "view": "Ver projeto"
+  },
+  "blog": {
+    "back": "Blog",
+    "readArticle": "Ler artigo",
+    "minRead": "{n} min de leitura",
+    "copyLink": "Copiar link",
+    "linkCopied": "Link do artigo copiado para a área de transferência"
+  },
+  "talks": {
+    "conference": "Conferências",
+    "talk": "Palestras ao vivo",
+    "podcast": "Podcasts",
+    "watch": "Assistir",
+    "listen": "Ouvir"
+  },
+  "publicationTypes": {
+    "journal": "Artigo de periódico",
+    "conference": "Artigo de congresso",
+    "report": "Relatório",
+    "thesis": "Tese",
+    "software": "Dados e software"
+  },
+  "error": {
+    "title": "Página não encontrada",
+    "description": "Desculpe, não foi possível encontrar esta página."
+  },
+  "footer": {
+    "credits": "© {year} Fabián Abarca · SIMOVI, Universidade da Costa Rica"
+  }
+}

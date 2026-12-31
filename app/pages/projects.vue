@@ -1,6 +1,8 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('projects-page', () => {
-  return queryCollection('pages').path('/projects').first()
+const { locale, t } = useI18n()
+
+const { data: page } = await useAsyncData(`projects-page-${locale.value}`, () => {
+  return queryCollection(localeCollection('pages', locale.value)).path(`/${locale.value}/projects`).first()
 })
 if (!page.value) {
   throw createError({
@@ -10,8 +12,8 @@ if (!page.value) {
   })
 }
 
-const { data: projects } = await useAsyncData('projects', () => {
-  return queryCollection('projects').all()
+const { data: projects } = await useAsyncData(`projects-${locale.value}`, () => {
+  return queryCollection(localeCollection('projects', locale.value)).all()
 })
 
 const { global } = useAppConfig()
@@ -88,7 +90,7 @@ useSeoMeta({
               :to="project.url"
               class="text-sm text-primary flex items-center"
             >
-              View Project
+              {{ t('projects.view') }}
               <UIcon
                 name="i-lucide-arrow-right"
                 class="size-4 text-primary transition-all opacity-0 group-hover:translate-x-1 group-hover:opacity-100"

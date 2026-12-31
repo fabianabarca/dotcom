@@ -4,11 +4,12 @@ type Event = {
   date: string
   location: string
   url?: string
-  category: 'Conference' | 'Live talk' | 'Podcast'
+  category: 'conference' | 'talk' | 'podcast'
 }
 
-const { data: page } = await useAsyncData('speaking', () => {
-  return queryCollection('speaking').first()
+const { locale, t } = useI18n()
+const { data: page } = await useAsyncData(`speaking-${locale.value}`, () => {
+  return queryCollection(localeCollection('speaking', locale.value)).first()
 })
 if (!page.value) {
   throw createError({
@@ -30,9 +31,9 @@ const { global } = useAppConfig()
 const groupedEvents = computed((): Record<Event['category'], Event[]> => {
   const events = page.value?.events || []
   const grouped: Record<Event['category'], Event[]> = {
-    'Conference': [],
-    'Live talk': [],
-    'Podcast': []
+    conference: [],
+    talk: [],
+    podcast: []
   }
   for (const event of events) {
     if (grouped[event.category]) grouped[event.category].push(event)
@@ -41,7 +42,7 @@ const groupedEvents = computed((): Record<Event['category'], Event[]> => {
 })
 
 function formatDate(dateString: string): string {
-  return new Date(dateString).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })
+  return new Date(dateString).toLocaleDateString(locale.value, { year: 'numeric', month: 'long' })
 }
 </script>
 
@@ -78,7 +79,7 @@ function formatDate(dateString: string): string {
           <h2
             class="lg:sticky lg:top-16 text-xl font-semibold tracking-tight text-highlighted"
           >
-            {{ category.replace(/([A-Z])/g, ' $1').replace(/^./, (str) => str.toUpperCase()) }}s
+            {{ t(`talks.${category}`) }}
           </h2>
         </div>
 
@@ -109,7 +110,7 @@ function formatDate(dateString: string): string {
             <UButton
               v-if="event.url"
               target="_blank"
-              :label="event.category === 'Podcast' ? 'Listen' : 'Watch'"
+              :label="event.category === 'podcast' ? t('talks.listen') : t('talks.watch')"
               variant="link"
               class="p-0 pt-2 gap-0"
             >

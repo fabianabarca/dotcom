@@ -1,0 +1,21 @@
+title: Charlas y divulgación
+description: Presentaciones en congresos, charlas invitadas y pódcast sobre sistemas inteligentes de movilidad y datos abiertos de transporte.
+links:
+  - label: Invíteme a hablar
+    size: md
+events:
+  # PLACEHOLDER: reemplazar con eventos reales
+  - category: conference
+    title: "[PLACEHOLDER: título de la ponencia]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: congreso, ciudad]"
+    url: "#"
+  - category: talk
+    title: "[PLACEHOLDER: título de la charla o seminario invitado]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: lugar, ciudad]"
+  - category: podcast
+    title: "[PLACEHOLDER: título del episodio]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: nombre del pódcast]"
+    url: "#"

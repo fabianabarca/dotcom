@@ -1,0 +1,45 @@
+title: Publicaciones
+description: Artículos arbitrados, ponencias, informes y software producidos con SIMOVI.
+links:
+  - label: Google Scholar
+    to: "#"
+    icon: i-simple-icons-googlescholar
+    color: neutral
+    variant: outline
+    target: _blank
+  - label: ORCID
+    to: "#"
+    icon: i-simple-icons-orcid
+    color: neutral
+    variant: ghost
+    target: _blank
+publications:
+  - type: report
+    title: "InfoTP: Sistemas de información para el transporte público inteligente, una guía práctica de diseño e implementación"
+    authors: "Abarca, F. et al."
+    venue: "SIMOVI, Universidad de Costa Rica. [PLACEHOLDER: confirmar autores y año]"
+    year: 2025
+    url: "https://github.com/simovilab/reporte-sitp"
+  - type: software
+    title: "Databús: un servidor en tiempo real que implementa GTFS Schedule y Realtime"
+    authors: "Abarca, F. et al."
+    venue: "Software de código abierto. [PLACEHOLDER: confirmar autores y año]"
+    year: 2025
+    url: "https://github.com/simovilab/databus"
+  - type: journal
+    title: "[PLACEHOLDER: título del artículo]"
+    authors: "Abarca, F., [PLACEHOLDER: coautores]"
+    venue: "[PLACEHOLDER: revista, volumen, páginas]"
+    year: 2024
+    url: "#"
+  - type: conference
+    title: "[PLACEHOLDER: título de la ponencia]"
+    authors: "Abarca, F., [PLACEHOLDER: coautores]"
+    venue: "[PLACEHOLDER: actas del congreso]"
+    year: 2024
+    url: "#"
+  - type: thesis
+    title: "[PLACEHOLDER: título de la tesis dirigida o escrita]"
+    authors: "[PLACEHOLDER: estudiante / director]"
+    venue: "[PLACEHOLDER: universidad]"
+    year: 2023

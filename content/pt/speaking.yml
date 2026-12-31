@@ -1,0 +1,21 @@
+title: Palestras e divulgação
+description: Apresentações em congressos, palestras convidadas e podcasts sobre sistemas inteligentes de mobilidade e dados abertos de transporte.
+links:
+  - label: Convide-me para palestrar
+    size: md
+events:
+  # PLACEHOLDER: substituir por eventos reais
+  - category: conference
+    title: "[PLACEHOLDER: título da apresentação]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: congresso, cidade]"
+    url: "#"
+  - category: talk
+    title: "[PLACEHOLDER: título da palestra ou seminário convidado]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: local, cidade]"
+  - category: podcast
+    title: "[PLACEHOLDER: título do episódio]"
+    date: "2025-01-01"
+    location: "[PLACEHOLDER: nome do podcast]"
+    url: "#"

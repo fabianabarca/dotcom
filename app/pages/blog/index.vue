@@ -1,6 +1,8 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('blog-page', () => {
-  return queryCollection('pages').path('/blog').first()
+const { locale } = useI18n()
+const localePath = useLocalePath()
+const { data: page } = await useAsyncData(`blog-page-${locale.value}`, () => {
+  return queryCollection(localeCollection('pages', locale.value)).path(`/${locale.value}/blog`).first()
 })
 if (!page.value) {
   throw createError({
@@ -9,8 +11,8 @@ if (!page.value) {
     fatal: true
   })
 }
-const { data: posts } = await useAsyncData('blogs', () =>
-  queryCollection('blog').order('date', 'DESC').all()
+const { data: posts } = await useAsyncData(`blogs-${locale.value}`, () =>
+  queryCollection(localeCollection('blog', locale.value)).order('date', 'DESC').all()
 )
 if (!posts.value) {
   throw createError({
@@ -57,7 +59,7 @@ useSeoMeta({
           <UBlogPost
             variant="naked"
             orientation="horizontal"
-            :to="post.path"
+            :to="localePath(post.path)"
             v-bind="post"
             :ui="{
               root: 'md:grid md:grid-cols-2 group overflow-visible transition-all duration-300',

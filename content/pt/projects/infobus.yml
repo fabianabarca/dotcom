@@ -1,0 +1,7 @@
+title: Infobús
+description: Plataforma de distribuição de informação para serviços de transporte público baseada em GTFS Schedule e GTFS Realtime, com interfaces web, móvel, sinalização, CMS e análise.
+# PLACEHOLDER image: substituir por uma captura ou diagrama do projeto
+image: https://picsum.photos/800/450?random=21
+url: "https://github.com/simovilab/infobus"
+tags: ["Informação ao passageiro", "GTFS", "Código aberto"]
+date: "2025"

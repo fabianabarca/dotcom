@@ -1,6 +1,7 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('publications', () => {
-  return queryCollection('pages').path('/publications').first()
+const { locale, t } = useI18n()
+const { data: page } = await useAsyncData(`publications-${locale.value}`, () => {
+  return queryCollection(localeCollection('pages', locale.value)).path(`/${locale.value}/publications`).first()
 })
 if (!page.value) {
   throw createError({
@@ -63,7 +64,7 @@ const groupedByYear = computed(() => {
               class="absolute inset-0"
             />
             <UBadge
-              :label="item.type"
+              :label="t(`publicationTypes.${item.type}`)"
               color="neutral"
               variant="subtle"
               class="mb-2"

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { IndexCollectionItem } from '@nuxt/content'
+import type { IndexEsCollectionItem as IndexCollectionItem } from '@nuxt/content'
 
 defineProps<{
   page: IndexCollectionItem

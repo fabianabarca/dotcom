@@ -6,7 +6,7 @@ description: "Professor and researcher at the University of Costa Rica. I lead S
 hero:
   links:
     - label: "Explore SIMOVI research"
-      to: /projects
+      to: /en/research
       color: "neutral"
   images:
     # PLACEHOLDER: replace with photos of SIMOVI, fieldwork, talks, etc.

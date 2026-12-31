@@ -5,16 +5,16 @@ links:
     size: md
 events:
   # PLACEHOLDER entries: replace with real events
-  - category: Conference
+  - category: conference
     title: "[PLACEHOLDER: conference talk title]"
     date: "2025-01-01"
     location: "[PLACEHOLDER: conference, city]"
     url: "#"
-  - category: Live talk
+  - category: talk
     title: "[PLACEHOLDER: invited talk or seminar title]"
     date: "2025-01-01"
     location: "[PLACEHOLDER: venue, city]"
-  - category: Podcast
+  - category: podcast
     title: "[PLACEHOLDER: podcast episode title]"
     date: "2025-01-01"
     location: "[PLACEHOLDER: podcast name]"

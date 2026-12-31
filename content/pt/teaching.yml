@@ -1,0 +1,18 @@
+title: Docência
+description: Cursos ministrados e orientação de estudantes na Universidade da Costa Rica.
+links:
+  - label: Consultas sobre orientação
+    icon: i-lucide-mail
+    color: neutral
+courses:
+  - code: IE-1003
+    title: Introdução ao Projeto de Sistemas de Engenharia
+    institution: Escola de Engenharia Elétrica, Universidade da Costa Rica
+    period: "[PLACEHOLDER: semestres ministrados]"
+    description: "Curso introdutório que usa Git e GitHub para o projeto colaborativo em engenharia. [PLACEHOLDER: confirmar título e descrição]"
+  - code: "[PLACEHOLDER: código]"
+    title: "[PLACEHOLDER: título do curso]"
+    institution: "[PLACEHOLDER: escola, universidade]"
+    period: "[PLACEHOLDER: semestres ministrados]"
+    description: "[PLACEHOLDER: breve descrição do curso]"
+    url: "#"

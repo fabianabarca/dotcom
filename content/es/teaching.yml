@@ -1,0 +1,18 @@
+title: Docencia
+description: Cursos impartidos y dirección de estudiantes en la Universidad de Costa Rica.
+links:
+  - label: Consultas sobre dirección
+    icon: i-lucide-mail
+    color: neutral
+courses:
+  - code: IE-1003
+    title: Introducción al Diseño de Sistemas de Ingeniería
+    institution: Escuela de Ingeniería Eléctrica, Universidad de Costa Rica
+    period: "[PLACEHOLDER: semestres impartidos]"
+    description: "Curso introductorio que usa Git y GitHub para el diseño colaborativo en ingeniería. [PLACEHOLDER: confirmar título y descripción]"
+  - code: "[PLACEHOLDER: código]"
+    title: "[PLACEHOLDER: título del curso]"
+    institution: "[PLACEHOLDER: escuela, universidad]"
+    period: "[PLACEHOLDER: semestres impartidos]"
+    description: "[PLACEHOLDER: descripción breve del curso]"
+    url: "#"

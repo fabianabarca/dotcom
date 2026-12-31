@@ -156,13 +156,6 @@ export default defineNuxtSchema({
       description: 'Footer configuration.',
       icon: 'i-mdi-page-layout-footer',
       fields: {
-        credits: field({
-          type: 'string',
-          title: 'Footer credits section',
-          description: 'Text to display as credits in the footer.',
-          icon: 'i-mdi-circle-edit-outline',
-          default: ''
-        }),
         links: field({
           type: 'array',
           title: 'Links',

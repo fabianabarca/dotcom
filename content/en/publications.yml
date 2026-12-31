@@ -14,31 +14,31 @@ links:
     variant: ghost
     target: _blank
 publications:
-  - type: Report
+  - type: report
     title: "InfoTP: Information systems for smart public transportation, a practical design and implementation guide"
     authors: "Abarca, F. et al."
     venue: "SIMOVI, University of Costa Rica. [PLACEHOLDER: confirm authors and year]"
     year: 2025
     url: "https://github.com/simovilab/reporte-sitp"
-  - type: Dataset & software
+  - type: software
     title: "Databús: a real-time server implementing GTFS Schedule and Realtime"
     authors: "Abarca, F. et al."
     venue: "Open-source software. [PLACEHOLDER: confirm authors and year]"
     year: 2025
     url: "https://github.com/simovilab/databus"
-  - type: Journal article
+  - type: journal
     title: "[PLACEHOLDER: article title]"
     authors: "Abarca, F., [PLACEHOLDER: co-authors]"
     venue: "[PLACEHOLDER: journal, volume, pages]"
     year: 2024
     url: "#"
-  - type: Conference paper
+  - type: conference
     title: "[PLACEHOLDER: paper title]"
     authors: "Abarca, F., [PLACEHOLDER: co-authors]"
     venue: "[PLACEHOLDER: conference proceedings]"
     year: 2024
     url: "#"
-  - type: Thesis
+  - type: thesis
     title: "[PLACEHOLDER: supervised or authored thesis title]"
     authors: "[PLACEHOLDER: student / advisor]"
     venue: "[PLACEHOLDER: university]"

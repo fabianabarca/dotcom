@@ -1,0 +1,32 @@
+title: Acerca de mí
+description: Profesor, investigador y encargado del Laboratorio de Sistemas Inteligentes de Movilidad (SIMOVI) de la Universidad de Costa Rica.
+content: |
+  Hola, soy **Fabián Abarca Calderón**, ingeniero y profesor de la **Escuela de Ingeniería Eléctrica** de la **Universidad de Costa Rica** (UCR), donde dirijo el **Laboratorio de Sistemas Inteligentes de Movilidad (SIMOVI)**.
+
+  ### Investigación
+
+  Mi investigación se centra en tecnologías digitales, analítica de datos y sistemas de información para el transporte público. En SIMOVI construimos herramientas abiertas y basadas en estándares (GTFS Schedule y Realtime, plataformas de información al pasajero, telemetría de vehículos y predicción de tiempos de llegada) que mejoran la accesibilidad y la eficiencia operativa del transporte.
+
+  [PLACEHOLDER: intereses de investigación, preguntas actuales y visión a largo plazo.]
+
+  ### Formación
+
+  - [PLACEHOLDER: Ph.D., área, institución, año]
+  - M.Sc., [PLACEHOLDER: área, institución, año]
+  - [PLACEHOLDER: Licenciatura en Ingeniería, institución, año]
+
+  ### Docencia y mentoría
+
+  Imparto cursos de diseño en ingeniería y temas afines en la UCR y superviso proyectos de grado y posgrado. Consulte la página de [docencia](/docencia) para más detalles.
+
+  ### Más allá del laboratorio
+
+  [PLACEHOLDER: intereses personales, proyectos comunitarios, participación en código abierto.]
+
+  Puede explorar los [proyectos de investigación](/investigacion) o escribirme a [fabian.abarca@ucr.ac.cr](mailto:fabian.abarca@ucr.ac.cr).
+images:
+  # PLACEHOLDER: reemplazar con fotos propias
+  - src: https://picsum.photos/600/800?random=11
+    alt: "PLACEHOLDER: en el laboratorio"
+  - src: https://picsum.photos/600/800?random=12
+    alt: "PLACEHOLDER: en un congreso"

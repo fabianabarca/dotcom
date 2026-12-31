@@ -1,5 +1,10 @@
 <script setup lang="ts">
+import * as uiLocales from '@nuxt/ui/locale'
+
 const colorMode = useColorMode()
+const { locale } = useI18n()
+
+const uiLocale = computed(() => uiLocales[locale.value as 'es' | 'en' | 'pt'])
 
 const color = computed(() => colorMode.value === 'dark' ? '#020618' : 'white')
 
@@ -13,7 +18,7 @@ useHead({
     { rel: 'icon', href: '/favicon.ico' }
   ],
   htmlAttrs: {
-    lang: 'en'
+    lang: locale
   }
 })
 
@@ -22,27 +27,12 @@ useSeoMeta({
   twitterCard: 'summary_large_image'
 })
 
-const [{ data: navigation }, { data: files }] = await Promise.all([
-  useAsyncData('navigation', () => {
-    return Promise.all([
-      queryCollectionNavigation('blog')
-    ])
-  }, {
-    transform: data => data.flat()
-  }),
-  useLazyAsyncData('search', () => {
-    return Promise.all([
-      queryCollectionSearchSections('blog')
-    ])
-  }, {
-    server: false,
-    transform: data => data.flat()
-  })
-])
+const { navigation, files } = await useSiteSearch()
+const navLinks = useNavLinks()
 </script>
 
 <template>
-  <UApp>
+  <UApp :locale="uiLocale">
     <NuxtLayout>
       <UMain class="relative">
         <NuxtPage />

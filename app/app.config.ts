@@ -24,7 +24,6 @@ export default defineAppConfig({
     }
   },
   footer: {
-    credits: `© ${new Date().getFullYear()} Fabián Abarca · SIMOVI, University of Costa Rica`,
     colorMode: false,
     links: [{
       'icon': 'i-simple-icons-github',

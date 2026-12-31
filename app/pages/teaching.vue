@@ -1,6 +1,7 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('teaching', () => {
-  return queryCollection('pages').path('/teaching').first()
+const { locale } = useI18n()
+const { data: page } = await useAsyncData(`teaching-${locale.value}`, () => {
+  return queryCollection(localeCollection('pages', locale.value)).path(`/${locale.value}/teaching`).first()
 })
 if (!page.value) {
   throw createError({

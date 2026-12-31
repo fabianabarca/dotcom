@@ -14,11 +14,13 @@
   },
   "dependencies": {
     "@comark/vue": "^0.11.0",
+    "@iconify-json/circle-flags": "^1.2.15",
     "@iconify-json/lucide": "^1.2.170",
     "@iconify-json/simple-icons": "^1.2.108",
     "@nuxt/content": "^3.17.1",
     "@nuxt/image": "^2.2.1",
     "@nuxt/ui": "^4.13.3",
+    "@nuxtjs/i18n": "^10.8.0",
     "@vueuse/nuxt": "^15.1.0",
     "better-sqlite3": "^13.2.0",
     "comark": "^0.11.0",
