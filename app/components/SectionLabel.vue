@@ -5,10 +5,20 @@ defineProps<{
 </script>
 
 <template>
-  <div class="flex items-center gap-4 annotation text-muted">
-    <span class="numbered-item text-primary" />
-    <span class="text-highlighted">{{ label }}</span>
+  <div
+    data-reveal
+    class="flex items-center gap-4 annotation text-muted"
+  >
     <span
+      data-reveal-part="fade"
+      class="numbered-item text-primary"
+    />
+    <span
+      data-reveal-part="fade"
+      class="text-highlighted"
+    >{{ label }}</span>
+    <span
+      data-reveal-part="rule"
       class="h-px flex-1 bg-(--ui-border)"
       aria-hidden="true"
     />

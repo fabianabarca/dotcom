@@ -14,8 +14,11 @@ const { data: projects } = await useAsyncData(`featured-projects-${locale.value}
     <UContainer>
       <SectionLabel :label="t('home.labels.projects')" />
 
-      <div class="mt-10 flex flex-wrap items-end justify-between gap-x-10 gap-y-4 md:mt-14">
-        <h2 class="reveal text-title text-highlighted">
+      <div
+        data-reveal
+        class="mt-10 flex flex-wrap items-end justify-between gap-x-10 gap-y-4 md:mt-14"
+      >
+        <h2 class="text-title text-highlighted">
           {{ t('projects.featured') }}
         </h2>
         <ArrowLink
@@ -25,14 +28,18 @@ const { data: projects } = await useAsyncData(`featured-projects-${locale.value}
         />
       </div>
 
-      <div class="mt-8 border-t border-inverted md:mt-10">
+      <div class="mt-8 md:mt-10">
+        <div
+          data-reveal="rule"
+          class="h-px bg-inverted"
+          aria-hidden="true"
+        />
         <ProjectEntry
           v-for="(project, index) in projects"
           :key="project.id"
           :project="project"
           :index="index"
           heading="h3"
-          class="reveal"
         />
       </div>
     </UContainer>

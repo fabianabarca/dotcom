@@ -44,10 +44,17 @@ const groupedEvents = computed(() => {
 function formatDate(dateString: string): string {
   return new Date(dateString).toLocaleDateString(locale.value, { year: 'numeric', month: 'long', timeZone: 'UTC' })
 }
+
+const root = useTemplateRef<HTMLElement>('root')
+
+useReveal(root)
 </script>
 
 <template>
-  <div v-if="page">
+  <div
+    v-if="page"
+    ref="root"
+  >
     <PageHeader
       name="speaking"
       :title="page.title"

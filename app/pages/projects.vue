@@ -24,10 +24,17 @@ useSeoMeta({
   description: page.value?.seo?.description || page.value?.description,
   ogDescription: page.value?.seo?.description || page.value?.description
 })
+
+const root = useTemplateRef<HTMLElement>('root')
+
+useReveal(root)
 </script>
 
 <template>
-  <div v-if="page">
+  <div
+    v-if="page"
+    ref="root"
+  >
     <PageHeader
       name="projects"
       :title="page.title"
@@ -53,10 +60,18 @@ useSeoMeta({
         v-if="projects?.length"
         class="mt-(--space-section)"
       >
-        <h2 class="text-title text-highlighted">
+        <h2
+          data-reveal
+          class="text-title text-highlighted"
+        >
           {{ t('projects.other') }}
         </h2>
-        <div class="mt-8 border-t border-inverted md:mt-10">
+        <div class="mt-8 md:mt-10">
+          <div
+            data-reveal="rule"
+            class="h-px bg-inverted"
+            aria-hidden="true"
+          />
           <ProjectEntry
             v-for="(project, index) in projects"
             :key="project.id"

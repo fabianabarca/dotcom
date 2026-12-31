@@ -20,7 +20,7 @@ withDefaults(defineProps<{
     {{ label }}
     <UIcon
       :name="icon"
-      class="size-4 shrink-0 transition-transform duration-300 ease-editorial group-hover/arrow:translate-x-1 motion-reduce:transition-none"
+      class="size-4 shrink-0 transition-transform duration-200 ease-editorial group-hover/arrow:translate-x-1 group-focus-visible/arrow:translate-x-1"
     />
   </ULink>
 </template>

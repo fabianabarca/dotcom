@@ -28,6 +28,13 @@ useSeoMeta({
   twitterImage: image.value
 })
 
+const root = useTemplateRef<HTMLElement>('root')
+
+useIntro(root, 'article', ({ add }) => {
+  add('rule', 'rule', 0)
+  add('deck', 'rise', 140, { duration: MOTION.intro })
+})
+
 const articleLink = computed(() => `${window?.location}`)
 
 const formatDate = (dateString: string) => {
@@ -41,11 +48,14 @@ const formatDate = (dateString: string) => {
 </script>
 
 <template>
-  <article v-if="page">
+  <article
+    v-if="page"
+    ref="root"
+  >
     <UContainer class="pt-6 md:pt-8">
       <nav
         :aria-label="t('breadcrumb')"
-        class="enter flex items-baseline gap-2 annotation text-muted"
+        class="flex items-baseline gap-2 annotation text-muted"
       >
         <NuxtLink
           :to="localePath('index')"
@@ -63,10 +73,7 @@ const formatDate = (dateString: string) => {
       </nav>
 
       <header class="mt-12 md:mt-20">
-        <p
-          class="enter flex items-center gap-3 annotation text-muted"
-          style="--enter-step: 1"
-        >
+        <p class="flex items-center gap-3 annotation text-muted">
           <time
             v-if="page.date"
             :datetime="new Date(page.date).toISOString().slice(0, 10)"
@@ -77,17 +84,14 @@ const formatDate = (dateString: string) => {
           >·</span>
           <span v-if="page.minRead">{{ t('blog.minRead', { n: page.minRead }) }}</span>
         </p>
-        <h1
-          class="enter mt-6 max-w-[18ch] font-serif text-[clamp(2.75rem,7vw,6rem)] leading-[0.98] tracking-[-0.02em] text-highlighted"
-          style="--enter-step: 2"
-        >
+        <h1 class="mt-6 max-w-[18ch] font-serif text-[clamp(2.75rem,7vw,6rem)] leading-[0.98] tracking-[-0.02em] text-highlighted">
           {{ page.title }}
         </h1>
       </header>
 
       <div
-        class="enter-rule mt-10 h-px bg-inverted md:mt-14"
-        style="--enter-step: 3"
+        data-intro="rule"
+        class="mt-10 h-px bg-inverted md:mt-14"
       />
 
       <div class="grid-editorial gap-y-10 pt-6 md:pt-8">
@@ -108,7 +112,10 @@ const formatDate = (dateString: string) => {
         </aside>
 
         <div class="col-span-4 md:col-span-8 md:col-start-5 lg:col-span-7 lg:col-start-6">
-          <p class="max-w-2xl text-deck text-toned">
+          <p
+            data-intro="deck"
+            class="max-w-2xl text-deck text-toned"
+          >
             {{ page.description }}
           </p>
           <NuxtImg

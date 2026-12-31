@@ -19,7 +19,10 @@ const { data: posts } = await useAsyncData(`index-blogs-${locale.value}`, () =>
       <SectionLabel :label="t('home.labels.notes')" />
 
       <div class="grid-editorial mt-10 gap-y-10 md:mt-14">
-        <div class="reveal col-span-4 md:col-span-5">
+        <div
+          data-reveal
+          class="col-span-4 md:col-span-5"
+        >
           <h2 class="text-title text-highlighted">
             {{ page.blog.title }}
           </h2>
@@ -41,7 +44,6 @@ const { data: posts } = await useAsyncData(`index-blogs-${locale.value}`, () =>
             <li
               v-for="post in posts"
               :key="post.path"
-              class="reveal"
             >
               <PostEntry :post="post" />
             </li>

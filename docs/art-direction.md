@@ -145,12 +145,7 @@ New figures should follow the same rules: line work in the text colour, one elem
 
 ### Motion
 
-- One easing curve (`--ease-editorial`) and short durations.
-- On load: the hero rises in steps, the rule draws from the left, and the second form of the monogram turns into place.
-- On scroll: `.reveal` blocks rise as they enter, only in browsers that can run it off the main thread; elsewhere they are simply visible.
-- On hover: links take the accent, arrows move in their direction.
-- Between pages: a 180ms fade.
-- Everything is disabled under `prefers-reduced-motion`, including the colour-mode wipe.
+Motion is specified in its own document: [motion.md](./motion.md). In short: the main heading of a page never moves, rules draw before the content they organise, text rises 12 px into place, the two figures are drawn in the order their parts relate, and everything is off under `prefers-reduced-motion`.
 
 ## 4. Working with the system
 

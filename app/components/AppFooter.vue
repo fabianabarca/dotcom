@@ -8,22 +8,41 @@ const sections = useSiteSections()
 
 // The contact page already carries the same invitation.
 const showInvitation = computed(() => getRouteBaseName(route) !== 'contact')
+
+const root = useTemplateRef<HTMLElement>('root')
+
+useReveal(root)
 </script>
 
 <template>
-  <footer class="mt-(--space-section)">
+  <footer
+    ref="root"
+    class="mt-(--space-section)"
+  >
     <section
       v-if="showInvitation"
       class="bg-(--band-bg) text-(--band-text)"
     >
-      <UContainer class="section-y">
-        <p class="annotation opacity-80">
+      <UContainer
+        data-reveal
+        class="section-y"
+      >
+        <p
+          data-reveal-part="fade"
+          class="annotation"
+        >
           {{ t('footer.cta.label') }}
         </p>
-        <h2 class="mt-6 text-headline">
+        <h2
+          data-reveal-part
+          class="mt-6 text-headline"
+        >
           <HeadlineText :text="t('footer.cta.title')" />
         </h2>
-        <div class="mt-10 flex flex-wrap items-baseline gap-x-10 gap-y-4 md:mt-14">
+        <div
+          data-reveal-part
+          class="mt-10 flex flex-wrap items-baseline gap-x-10 gap-y-4 md:mt-14"
+        >
           <a
             :href="`mailto:${global.email}`"
             class="group inline-flex items-baseline gap-3 text-deck underline decoration-1 underline-offset-[0.3em] decoration-current/40 transition-[text-decoration-color] hover:decoration-current focus-visible:outline-current"
@@ -31,7 +50,7 @@ const showInvitation = computed(() => getRouteBaseName(route) !== 'contact')
             {{ global.email }}
             <UIcon
               name="i-lucide-arrow-up-right"
-              class="size-5 shrink-0 self-center transition-transform duration-300 ease-editorial group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
+              class="size-5 shrink-0 self-center transition-transform duration-200 ease-editorial group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-focus-visible:-translate-y-0.5 group-focus-visible:translate-x-0.5"
             />
           </a>
           <NuxtLink
@@ -73,9 +92,9 @@ const showInvitation = computed(() => getRouteBaseName(route) !== 'contact')
             >
               <NuxtLink
                 :to="section.to"
-                class="inline-flex items-baseline gap-3 text-default transition-colors hover:text-primary"
+                class="group inline-flex items-baseline gap-3 text-default transition-colors hover:text-primary"
               >
-                <span class="annotation text-dimmed">{{ section.folio }}</span>
+                <span class="annotation text-dimmed transition-colors group-hover:text-primary group-focus-visible:text-primary">{{ section.folio }}</span>
                 {{ section.label }}
               </NuxtLink>
             </li>
@@ -95,12 +114,12 @@ const showInvitation = computed(() => getRouteBaseName(route) !== 'contact')
                 :href="link.to"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-1.5 text-default transition-colors hover:text-primary"
+                class="group inline-flex items-center gap-1.5 text-default transition-colors hover:text-primary"
               >
                 {{ link.label }}
                 <UIcon
                   name="i-lucide-arrow-up-right"
-                  class="size-3.5 text-dimmed"
+                  class="size-3.5 text-dimmed transition duration-200 ease-editorial group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary group-focus-visible:-translate-y-0.5 group-focus-visible:translate-x-0.5"
                 />
               </a>
             </li>
@@ -120,9 +139,13 @@ const showInvitation = computed(() => getRouteBaseName(route) !== 'contact')
         <span v-if="global.location">{{ global.location.label }} · {{ global.location.coordinates }}</span>
         <a
           href="#top"
-          class="transition-colors hover:text-primary"
+          class="group inline-flex gap-1.5 transition-colors hover:text-primary"
         >
-          {{ t('footer.top') }} ↑
+          {{ t('footer.top') }}
+          <span
+            class="transition-transform duration-200 ease-editorial group-hover:-translate-y-0.5 group-focus-visible:-translate-y-0.5"
+            aria-hidden="true"
+          >↑</span>
         </a>
       </div>
     </UContainer>
