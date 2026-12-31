@@ -24,7 +24,10 @@ const categories = computed(() => {
       <SectionLabel :label="t('home.labels.questions')" />
 
       <div class="grid-editorial mt-10 gap-y-10 md:mt-14">
-        <div class="reveal col-span-4 md:col-span-5">
+        <div
+          data-reveal
+          class="col-span-4 md:col-span-5"
+        >
           <h2 class="text-title text-highlighted">
             {{ page.faq.title }}
           </h2>

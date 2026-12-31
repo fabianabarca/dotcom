@@ -38,7 +38,7 @@ const menuLinks = computed(() => props.links.flatMap(link => link.children?.leng
       highlight-color="primary"
       content-orientation="vertical"
       :ui="{
-        link: 'px-3 text-[0.8125rem] tracking-tight after:inset-x-3 after:-bottom-[17px] after:h-0.5 after:rounded-none',
+        link: 'nav-mark px-3 text-[0.8125rem] tracking-tight after:inset-x-3 after:-bottom-[17px] after:h-0.5 after:rounded-none',
         linkLeadingIcon: 'hidden',
         linkTrailingIcon: 'size-4',
         viewport: 'shadow-none ring-accented',

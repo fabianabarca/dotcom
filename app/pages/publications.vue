@@ -28,10 +28,17 @@ const groupedByYear = computed(() => {
   }
   return Object.entries(groups).sort(([a], [b]) => Number(b) - Number(a))
 })
+
+const root = useTemplateRef<HTMLElement>('root')
+
+useReveal(root)
 </script>
 
 <template>
-  <div v-if="page">
+  <div
+    v-if="page"
+    ref="root"
+  >
     <PageHeader
       name="publications"
       :title="page.title"

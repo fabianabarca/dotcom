@@ -17,7 +17,10 @@ const date = computed(() => new Date(props.post.date).toLocaleDateString(locale.
 </script>
 
 <template>
-  <article class="group relative border-b border-default py-6 md:py-7">
+  <article
+    data-reveal
+    class="group relative border-b border-default py-6 md:py-7"
+  >
     <p class="flex items-center gap-3 annotation text-muted">
       <time :datetime="new Date(post.date).toISOString().slice(0, 10)">{{ date }}</time>
       <span aria-hidden="true">·</span>
@@ -26,7 +29,7 @@ const date = computed(() => new Date(props.post.date).toLocaleDateString(locale.
     <h3 class="mt-3 font-serif text-3xl leading-[1.08] text-highlighted md:text-4xl">
       <NuxtLink
         :to="localePath(post.path)"
-        class="transition-colors after:absolute after:inset-0 group-hover:text-primary"
+        class="title-rule after:absolute after:inset-0 focus-visible:text-primary group-hover:text-primary"
       >
         {{ post.title }}
       </NuxtLink>

@@ -9,8 +9,7 @@ export default defineNuxtConfig({
     '@nuxtjs/i18n',
     'nuxt-studio',
     '@vueuse/nuxt',
-    'nuxt-og-image',
-    'motion-v/nuxt'
+    'nuxt-og-image'
   ],
 
   devtools: {
@@ -18,6 +17,14 @@ export default defineNuxtConfig({
   },
 
   app: {
+    head: {
+      // Runs before first paint. Without JavaScript, or with reduced motion, the page stays static.
+      script: [{
+        key: 'motion',
+        innerHTML: 'matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.dataset.motion="pending")',
+        tagPosition: 'head'
+      }]
+    },
     pageTransition: { name: 'page', mode: 'out-in' }
   },
 

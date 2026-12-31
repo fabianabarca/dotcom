@@ -7,7 +7,10 @@ defineProps<{
 </script>
 
 <template>
-  <article class="group border-b border-default pb-6 pt-5 first:pt-1">
+  <article
+    data-reveal
+    class="group border-b border-default pb-6 pt-5 first:pt-1"
+  >
     <p
       v-if="meta"
       class="annotation text-muted"

@@ -6,8 +6,12 @@ defineProps<{
 </script>
 
 <template>
-  <section class="grid-editorial gap-y-5 border-t border-inverted pt-4">
+  <section
+    data-reveal
+    class="grid-editorial gap-y-5 border-t border-inverted pt-4"
+  >
     <h2
+      data-reveal-part
       class="col-span-4 text-2xl font-semibold tracking-[-0.025em] text-highlighted md:col-span-5 lg:sticky lg:top-[calc(var(--ui-header-height)+1.5rem)] lg:self-start"
       :class="{ 'font-mono font-normal tracking-normal': numeric }"
     >

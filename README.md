@@ -13,7 +13,7 @@ See the [content strategy](docs/content-strategy.md) for positioning, audiences,
 
 ## Design
 
-The visual identity is documented in the [art direction](docs/art-direction.md): palette, typography, grid, components, figures, and motion. Design tokens live in `app/assets/css/main.css` and component defaults in `app/app.config.ts`.
+The visual identity is documented in the [art direction](docs/art-direction.md): palette, typography, grid, components, and figures. Movement is specified in [motion](docs/motion.md) and implemented with Anime.js in `app/composables/useMotion.ts`. Design tokens live in `app/assets/css/main.css` and component defaults in `app/app.config.ts`.
 
 - Wrap a phrase of a page `title` in asterisks to set it in serif italic, for example `"Ideas *and notes*"`.
 - To show a portrait in the homepage hero and on the About page, add the photograph to `public/` and set `global.portrait.src` in `app/app.config.ts`. Until then the hero shows a construction drawing of the FA monogram.

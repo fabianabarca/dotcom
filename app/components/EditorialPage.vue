@@ -17,10 +17,17 @@ useSeoMeta({
   description: page.value.seo?.description || page.value.description,
   ogDescription: page.value.seo?.description || page.value.description
 })
+
+const root = useTemplateRef<HTMLElement>('root')
+
+useReveal(root)
 </script>
 
 <template>
-  <div v-if="page">
+  <div
+    v-if="page"
+    ref="root"
+  >
     <PageHeader
       :name="name"
       :title="page.title"

@@ -14,7 +14,10 @@ const { t } = useI18n()
       <SectionLabel :label="t('home.labels.work')" />
 
       <div class="grid-editorial mt-10 gap-y-12 md:mt-14">
-        <div class="reveal col-span-4 md:col-span-5">
+        <div
+          data-reveal
+          class="col-span-4 md:col-span-5"
+        >
           <h2 class="text-title text-highlighted">
             {{ page.lab.title }}
           </h2>
@@ -36,23 +39,40 @@ const { t } = useI18n()
           </ul>
         </div>
 
-        <ol class="col-span-4 border-t border-inverted md:col-span-6 md:col-start-7">
-          <li
-            v-for="(area, index) in page.lab.areas"
-            :key="area.title"
-            class="reveal grid grid-cols-[2.5rem_1fr] gap-x-4 border-b border-default py-6 md:grid-cols-[4rem_1fr] md:py-7"
-          >
-            <span class="pt-1.5 annotation text-primary">{{ String.fromCharCode(65 + index) }}</span>
-            <div>
-              <h3 class="text-xl font-semibold tracking-[-0.02em] text-highlighted md:text-2xl">
-                {{ area.title }}
-              </h3>
-              <p class="mt-2 max-w-lg text-muted">
-                {{ area.description }}
-              </p>
-            </div>
-          </li>
-        </ol>
+        <div class="col-span-4 md:col-span-6 md:col-start-7">
+          <div
+            data-reveal="rule"
+            class="h-px bg-inverted"
+            aria-hidden="true"
+          />
+          <ol>
+            <li
+              v-for="(area, index) in page.lab.areas"
+              :key="area.title"
+              data-reveal
+              class="grid grid-cols-[2.5rem_1fr] gap-x-4 border-b border-default py-6 md:grid-cols-[4rem_1fr] md:py-7"
+            >
+              <span
+                data-reveal-part="fade"
+                class="pt-1.5 annotation text-primary"
+              >{{ String.fromCharCode(65 + index) }}</span>
+              <div>
+                <h3
+                  data-reveal-part
+                  class="text-xl font-semibold tracking-[-0.02em] text-highlighted md:text-2xl"
+                >
+                  {{ area.title }}
+                </h3>
+                <p
+                  data-reveal-part
+                  class="mt-2 max-w-lg text-muted"
+                >
+                  {{ area.description }}
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
       </div>
     </UContainer>
   </section>
